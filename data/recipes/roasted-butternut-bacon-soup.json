@@ -1,0 +1,54 @@
+{
+  "id": "roasted-butternut-bacon-soup",
+  "title": "Roasted Butternut Bacon Soup",
+  "summary": "Roasted squash, apple and pepper blended with warm spices, topped with bacon and feta.",
+  "tags": ["soup", "butternut squash", "dinner"],
+  "serves": 8,
+  "time": { "prep": 30, "cook": 75, "total": 105 },
+  "ingredients": [
+    { "items": [
+      "1 tablespoon extra virgin olive oil",
+      "1 large butternut squash (around 3 pounds)",
+      "4 strips thick-cut smoky bacon (cut in half lengthwise and then cut in small dice)",
+      "1 large onion (roughly chopped)",
+      "3 medium cloves garlic (smashed and peeled)",
+      "1 large golden delicious apple (cored and cut into chunks - don't worry about peeling it)",
+      "1 large yellow or orange bell pepper (coarsely chopped)",
+      "½ teaspoon cumin",
+      "½ teaspoon curry powder",
+      "¼ teaspoon cinnamon",
+      "4 cups low sodium chicken broth",
+      "1 tablespoon fresh thyme leaves (more for garnish)",
+      "1 teaspoon kosher salt (more to taste)",
+      "1/4 cup half and half",
+      "freshly ground black pepper",
+      "crumbled Feta cheese (for garnish)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 400°F and line a sheet pan with foil.",
+      "Microwave the whole squash 2 minutes to soften the skin. Trim a thin slice off the bottom so it stands up, then cut it in half from top to bottom.",
+      "Oil the foil, then lay the halves cut side down and rub the skins with your oily hands. Roast 40 to 45 minutes until very tender. When cool enough, scoop out the seeds, then scoop out the flesh.",
+      "Meanwhile, cook the bacon in a Dutch oven over medium until crisp. Lift it out and keep it for garnish. Leave about 2 tablespoons of fat in the pot.",
+      "Add the onion, apple, bell pepper, garlic, cumin, curry powder and cinnamon. Cook 8 to 10 minutes until soft.",
+      "Add the broth and squash. Cover with the lid slightly open and cook 20 minutes, until everything is very soft.",
+      "Off the heat, add the thyme and blend smooth with a stick blender. (In a regular blender, let it cool first and vent the lid with a towel over it.)",
+      "Stir in the half and half, then add salt and plenty of pepper to taste.",
+      "Serve topped with feta, the bacon and a few thyme leaves."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "A 3-pound squash gives 4 to 4½ cups of cubes. With pre-cut squash, use about 2½ pounds, toss with oil and roast at 400°F for 20 to 25 minutes, stirring a few times.",
+      "Half and half is half milk, half cream. Cream works instead.",
+      "It gets more flavorful as it sits."
+    ],
+    "readers": [
+      "A Granny Smith apple works well, peel on.",
+      "One reader makes it vegan by leaving out the bacon and adding a little soy sauce for depth.",
+      "Readers say the salty bacon and feta are what make it."
+    ]
+  },
+  "source": { "site": "The Café Sucré Farine", "url": "https://thecafesucrefarine.com/roasted-butternut-squash-bacon-soup/", "copied": "2026-12-20" }
+}

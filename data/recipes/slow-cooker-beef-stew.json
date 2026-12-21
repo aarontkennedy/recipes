@@ -1,0 +1,41 @@
+{
+  "id": "slow-cooker-beef-stew",
+  "title": "Slow-Cooker Beef Stew",
+  "summary": "Browned beef with potatoes, carrots and celery in a tomato broth seasoned with mustard and thyme.",
+  "tags": ["beef", "stew", "slow cooker", "dinner"],
+  "serves": 8,
+  "makes": "2 quarts",
+  "time": { "prep": 25, "cook": 420, "total": 445 },
+  "ingredients": [
+    { "items": [
+      "1-1/2 pounds potatoes, peeled and cubed",
+      "6 medium carrots, cut into 1-inch lengths",
+      "1 medium onion, coarsely chopped",
+      "3 celery ribs, coarsely chopped",
+      "3 tablespoons all-purpose flour",
+      "1-1/2 pounds beef stew meat, cut into 1-inch cubes",
+      "3 tablespoons canola oil",
+      "1 can (14-1/2 ounces) diced tomatoes, undrained",
+      "1 can (14-1/2 ounces) beef broth",
+      "1 teaspoon ground mustard",
+      "1/2 teaspoon salt",
+      "1/2 teaspoon pepper",
+      "1/2 teaspoon dried thyme",
+      "1/2 teaspoon browning sauce, optional",
+      "Minced fresh thyme, optional"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Layer the potatoes, carrots, onion and celery in a 5-quart slow cooker.",
+      "Coat the beef in the flour. Brown it in the oil in a large skillet, in batches so the pieces don't touch, and lay it over the vegetables.",
+      "Mix the tomatoes, broth, mustard, salt, pepper, thyme and browning sauce if using. Pour it into the hot skillet and scrape up the browned bits, then pour over the beef.",
+      "Cover and cook on low 7 to 8 hours, until the meat and vegetables are tender. Sprinkle with fresh thyme if you like."
+    ] }
+  ],
+  "notes": {
+    "author": ["Crowding the skillet steams the meat instead of browning it, and you lose the deep flavor."],
+    "readers": []
+  },
+  "source": { "site": "Taste of Home", "author": "Lindsay D. Mattison", "url": "https://www.tasteofhome.com/recipes/slow-cooker-beef-stew", "copied": "2026-12-20" }
+}

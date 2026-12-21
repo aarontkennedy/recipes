@@ -1,0 +1,36 @@
+{
+  "id": "buffalo-chicken-dip",
+  "title": "Buffalo Chicken Dip",
+  "summary": "Hot, creamy dip of chicken, cream cheese, ranch, wing sauce and cheddar. Gone fast at any party.",
+  "tags": ["appetizer", "chicken", "dip", "quick"],
+  "serves": 8,
+  "time": { "prep": 5, "cook": 15, "total": 20 },
+  "ingredients": [
+    { "items": [
+      "1 1/2 cups cooked and shredded chicken (or a 12 ounce can chunk chicken, drained)",
+      "1 (8 ounce) package cream cheese, room temperature",
+      "1/2 cup Ranch dressing",
+      "1/2 cup Buffalo wing sauce",
+      "3/4 cup shredded Cheddar cheese",
+      "blue cheese crumbles (optional)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 350°F.",
+      "Warm the chicken with the wing sauce in a skillet over medium heat, breaking up any big pieces. Stir in the cream cheese and ranch and keep stirring until smooth and warm.",
+      "Stir in the cheddar. Spread in a shallow dish or pie pan and scatter blue cheese over the top (or over just half, for anyone who doesn't like it).",
+      "Bake 15 to 20 minutes, or microwave, until the cheese melts. Serve with chips."
+    ] }
+  ],
+  "notes": {
+    "author": ["The recipe came to the author from Kim Denney."],
+    "readers": [
+      "A potluck and party favorite that never has leftovers; canned chicken makes it even quicker.",
+      "You can put everything in a slow cooker instead.",
+      "It's good with or without the cheddar.",
+      "For a low-carb version, spread it over cooked cauliflower and top with crushed pork rinds."
+    ]
+  },
+  "source": { "site": "The Girl Who Ate Everything", "author": "Christy Denney", "url": "https://www.the-girl-who-ate-everything.com/football-kickoff-buffalo-chicken-dip/", "copied": "2026-12-20" }
+}

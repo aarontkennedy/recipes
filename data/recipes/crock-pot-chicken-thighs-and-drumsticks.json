@@ -1,0 +1,40 @@
+{
+  "id": "crock-pot-chicken-thighs-and-drumsticks",
+  "title": "Crock Pot Chicken Thighs and Drumsticks",
+  "summary": "Bone-in chicken pieces slow-cooked in a soy, ginger and garlic sauce. Low carb, and you can set it up the night before.",
+  "tags": ["chicken", "slow cooker", "dinner", "low carb"],
+  "serves": 12,
+  "time": { "prep": 5, "cook": 360, "total": 365 },
+  "ingredients": [
+    { "items": [
+      "1/2 cup liquid aminos (or gluten free soy sauce)",
+      "2 cups water",
+      "1 teaspoon ground ginger",
+      "1 teaspoon garlic powder",
+      "15 drops SweetLeaf Stevia drops (or 2 tablespoons Swerve)",
+      "1/4 teaspoon blackstrap molasses (optional)",
+      "6 1/2 pounds chicken (cut into pieces)",
+      "salt and pepper"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "In a large (6-quart) slow cooker, stir together the aminos, water, ginger, garlic powder, sweetener and molasses if you're using it.",
+      "Pat the chicken dry, season it with salt and pepper, and add it to the pot.",
+      "Cook 5 to 6 hours on high or 7 to 8 on low, until thighs and legs reach 175°F inside."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Check doneness with an instant-read thermometer.",
+      "The chicken is ordinary bone-in pieces from a whole chicken.",
+      "The molasses is optional. Any sweetener works, including honey, or leave it out.",
+      "You can load the crock the night before."
+    ],
+    "readers": [
+      "Readers love the flavor and the easy prep; it works with a mix of thighs and tenders too, with plenty of sauce.",
+      "Expect broth in the pot: the skin only browns where it sits above the liquid, so a wide oval cooker helps."
+    ]
+  },
+  "source": { "site": "Low Carb Yum", "author": "Lisa MarcAurele", "url": "http://lowcarbyum.com/crock-pot-chicken-thighs-and-drumsticks/", "copied": "2026-12-20" }
+}

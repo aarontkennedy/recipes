@@ -1,0 +1,61 @@
+{
+  "id": "german-sauerkraut",
+  "title": "German Sauerkraut",
+  "summary": "Traditional sauerkraut from just cabbage and salt, with optional bay and caraway.",
+  "tags": [
+    "fermenting",
+    "preserving",
+    "side",
+    "vegetarian"
+  ],
+  "serves": 12,
+  "time": {
+    "prep": 20
+  },
+  "ingredients": [
+    {
+      "items": [
+        "1 medium head white cabbage (outer leaves removed)",
+        "1 Tbsp salt (see notes)",
+        "A few bay leaves (optional)",
+        "1/2 tsp caraway seeds (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Make sure everything is very clean: pour boiling water over the jar and tools and let them air-dry.",
+        "Take off the outer cabbage leaves, saving one. Quarter the cabbage, cut out the core, and shred it into very thin ribbons, about ⅛ inch.",
+        "Weigh the cabbage to work out the salt (2% of its weight; see the notes).",
+        "In a big bowl, massage the cabbage and salt hard with clean hands for 5 to 10 minutes, until it gives off lots of liquid. Letting it sit 10 to 15 minutes first makes this easier.",
+        "Pack the cabbage and its liquid tightly into a large mason jar until it's under the liquid. Don't fill it to the top: it fizzes and expands.",
+        "Add the bay leaves and caraway if using. Lay a circle cut from the saved leaf on top and weigh it down with fermenting weights or clean stones in a zip-top bag.",
+        "Cover with a cloth or plastic wrap and a rubber band, or an airlock lid. Ferment somewhere cool and dark, ideally 64 to 72°F, for 2 to 3 weeks.",
+        "Each day, open it to let gas out and press the cabbage back under the liquid. Top up with 2% salt brine if the liquid runs low, and skim off any scum.",
+        "When it's as sour as you like, close the lid and refrigerate. The author lets it go on fermenting in the fridge 2 to 3 more weeks before eating it."
+      ]
+    }
+  ],
+  "notes": {
+    "author": [
+      "Salt is 2% of the cabbage's weight in general (20 g per kg); use less when it's cool and more when it's warm. 59–64°F: 1.5%, 3 to 5 weeks. 64–72°F: 1.8–2%, 2 to 3 weeks. 72–77°F: 2%, 7 to 10 days. 77–82°F: 2.2–2.5%, 3 to 6 days. Over 82°F: 2.5%, 2 to 4 days.",
+      "Never skip the salt: it protects the ferment. The author uses sea salt or Himalayan salt.",
+      "Keep the cabbage under the brine, or mold can grow.",
+      "The steps mention juniper berries as another optional extra.",
+      "Try two jars at once and ferment one longer, to find what you like. A little smoked paprika is good on the finished kraut."
+    ],
+    "readers": [
+      "First-timers say it turned out well; one reader compared it to their grandfather's old-fashioned crock sauerkraut.",
+      "Bad smells in the first week (sulfur, rotten eggs) are normal while it gets going.",
+      "Too salty? Give it a quick rinse before eating, though that washes off some of the good bacteria.",
+      "Asked about wild temperature swings, the author suggested waiting for steadier weather before starting a batch."
+    ]
+  },
+  "source": {
+    "site": "Elavegan",
+    "author": "Ela",
+    "url": "https://elavegan.com/how-to-make-sauerkraut/",
+    "copied": "2026-12-20"
+  }
+}

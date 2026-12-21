@@ -1,0 +1,38 @@
+{
+  "id": "old-fashioned-baked-beans",
+  "title": "Old-Fashioned Baked Beans",
+  "summary": "Dried navy beans baked low and slow with molasses, bacon and brown sugar. A potluck and barbecue side.",
+  "tags": ["side", "beans"],
+  "serves": 16,
+  "time": { "prep": 110, "cook": 180, "total": 290 },
+  "ingredients": [
+    { "items": [
+      "1 pound dried navy beans",
+      "1-1/2 teaspoons salt",
+      "4 quarts cold water, divided",
+      "1 cup chopped red onion",
+      "1/2 cup molasses",
+      "6 bacon strips, cooked and crumbled",
+      "1/4 cup packed brown sugar",
+      "1 teaspoon ground mustard",
+      "1/4 teaspoon pepper"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Bring the beans, salt and 2 quarts of the water to a boil in a large pot. Boil 2 minutes, then take off the heat and let stand 1 hour. Drain and throw out the water.",
+      "Cover the beans with the other 2 quarts of water, bring to a boil, then cover and simmer 1½ to 2 hours until tender. Drain, saving the liquid.",
+      "Heat the oven to 325°F. Stir 1 cup of the saved liquid into the beans with the onion, molasses, bacon, brown sugar, mustard and pepper. Pour into a greased 2½-quart baking dish.",
+      "Cover and bake 3 to 3½ hours, until as thick as you like. Stir now and then, adding more of the saved liquid if it gets dry."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "You can soak the beans overnight instead of the quick soak. Either way, soaking helps them cook faster and more evenly.",
+      "Cook the beans soft before adding the molasses: acidic ingredients stop dried beans from softening.",
+      "The beans keep thickening as they bake. If you've thrown out the cooking liquid, thin with water or broth."
+    ],
+    "readers": []
+  },
+  "source": { "site": "Taste of Home", "author": "Lindsay D. Mattison", "url": "https://www.tasteofhome.com/recipes/old-fashioned-baked-beans/", "copied": "2026-12-20" }
+}

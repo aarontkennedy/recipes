@@ -1,0 +1,26 @@
+{
+  "id": "homemade-tortillas",
+  "title": "Homemade Flour Tortillas",
+  "summary": "Soft flour tortillas from four pantry ingredients, cooked in a hot skillet.",
+  "tags": ["bread", "mexican", "quick"],
+  "makes": "8 tortillas",
+  "time": { "prep": 10, "cook": 20, "total": 30 },
+  "ingredients": [
+    { "items": [
+      "2 cups all-purpose flour",
+      "1/2 teaspoon salt",
+      "3/4 cup water",
+      "3 tablespoons olive oil"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Mix the flour and salt in a large bowl, then stir in the water and oil.",
+      "Tip the shaggy dough onto a floured counter and knead 10 to 12 times until smooth, adding a little flour or water if needed. Let it rest 10 minutes.",
+      "Divide into 8 pieces and roll each into a 7-inch circle on a lightly floured surface. Roll them thin, but not so thin that holes appear.",
+      "Cook one at a time in a greased, hot cast-iron or other heavy skillet over medium heat, about 1 minute a side, until lightly browned. Serve warm."
+    ] }
+  ],
+  "notes": { "author": [], "readers": [] },
+  "source": { "site": "Taste of Home", "author": "Rosemary Siefert", "url": "https://www.tasteofhome.com/recipes/homemade-tortillas/", "copied": "2026-12-20" }
+}

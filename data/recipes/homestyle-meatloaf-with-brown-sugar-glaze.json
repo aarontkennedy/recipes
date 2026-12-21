@@ -1,0 +1,47 @@
+{
+  "id": "homestyle-meatloaf-with-brown-sugar-glaze",
+  "title": "Homestyle Meatloaf with Brown Sugar Glaze",
+  "summary": "A classic beef meatloaf with oats, tomatoes and green pepper under a sweet ketchup glaze.",
+  "tags": ["beef", "dinner"],
+  "serves": 6,
+  "time": { "prep": 15, "cook": 60, "total": 75 },
+  "ingredients": [
+    { "items": [
+      "1 pound ground beef chuck",
+      "1 1/4 teaspoons salt",
+      "1/4 teaspoon ground black pepper",
+      "1/2 cup chopped onion",
+      "1/2 cup chopped green bell pepper",
+      "1 egg (beaten)",
+      "8 ounce can diced tomatoes with the juice",
+      "1/2 cup quick cooking oats"
+    ] },
+    { "section": "Brown sugar glaze", "items": [
+      "1/3 cup ketchup",
+      "3 tablespoons brown sugar",
+      "1 tablespoon yellow mustard"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 375°F.",
+      "Mix the beef, salt, pepper, onion, green pepper, egg, oats and tomatoes, by hand if needed, just until combined. Don't overwork it.",
+      "Shape into a loaf in a baking dish.",
+      "Stir the ketchup, brown sugar and mustard together and spread it over the loaf before it goes in the oven.",
+      "Bake uncovered for 1 hour. Twice during baking, tip the dish and spoon off the fat."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Only 8-ounce tomatoes? Use half of a standard 14.5-ounce can.",
+      "For a much bigger batch, make two loaves in separate pans rather than one huge one.",
+      "Honey can replace the brown sugar in the glaze."
+    ],
+    "readers": [
+      "Yellow or orange pepper works, or skip the pepper: some families find green pepper too strong.",
+      "One reader softened chopped onion, carrot and celery in a pan first and called it their new favorite.",
+      "A little garlic powder in the meat goes well against the sweet glaze."
+    ]
+  },
+  "source": { "site": "Feast and Farm", "url": "https://feastandfarm.com/homestyle-meatloaf-brown-sugar-glaze/", "copied": "2026-12-20" }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "stove-top-macaroni-n-cheese",
+  "title": "Easy Stove-Top Macaroni & Cheese",
+  "summary": "Creamy mac and cheese with a simple cheddar sauce, made in about the time the pasta takes to cook.",
+  "tags": ["pasta", "vegetarian", "quick", "dinner", "side"],
+  "serves": 6,
+  "time": { "prep": 15, "cook": 15, "total": 30 },
+  "ingredients": [
+    { "items": [
+      "16 ounces elbow macaroni",
+      "1/4 cup butter",
+      "1/4 cup all-purpose flour",
+      "1/2 teaspoon salt",
+      "1 dash black pepper",
+      "2 cups milk, warmed",
+      "2 cups shredded cheddar cheese or 8 ounces cheddar cheese"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Cook the macaroni as the package says.",
+      "Meanwhile, melt the butter in a saucepan over medium. Whisk in the flour and keep stirring 3 to 5 minutes to cook it.",
+      "Add the salt and pepper, then the warm milk a little at a time, stirring well after each addition.",
+      "Cook and stir until bubbling and thickened.",
+      "Add the cheese a handful at a time, letting each melt before the next.",
+      "Drain the macaroni and stir it into the sauce."
+    ] }
+  ],
+  "notes": {
+    "author": [],
+    "readers": [
+      "Gritty or floury sauce comes from undercooked flour: cook it the full 3 to 5 minutes and keep stirring the whole time.",
+      "Opinions split on the pasta: some find a pound too much for the sauce (an older version used 8 ounces), others double the pasta because there's so much sauce. Start with less and add.",
+      "Extra-sharp cheddar gives more flavor. Popular extras: dry mustard, garlic powder, a pinch of nutmeg or cayenne, paprika, bacon bits.",
+      "Mixing in other cheeses works well."
+    ]
+  },
+  "source": { "site": "Food.com", "author": "Marie", "url": "http://www.geniuskitchen.com/recipe/easy-stove-top-macaroni-cheese-60350", "copied": "2026-12-20" }
+}

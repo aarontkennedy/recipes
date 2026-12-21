@@ -1,0 +1,47 @@
+{
+  "id": "the-best-crockpot-beef-stew",
+  "title": "The Best Crockpot Beef Stew",
+  "summary": "Dump-and-go beef stew with potatoes, carrots, peas and corn in a tomato and Worcestershire broth.",
+  "tags": ["beef", "stew", "slow cooker", "dinner"],
+  "serves": 8,
+  "time": { "prep": 10, "cook": 600, "total": 610 },
+  "ingredients": [
+    { "items": [
+      "2 pounds beef stew meat (cut into bite-sized pieces)",
+      "1 tsp Salt",
+      "1 tsp pepper",
+      "1 medium onion (finely chopped)",
+      "2 celery ribs (sliced)",
+      "2-3 cloves of garlic (minced)",
+      "6 oz can tomato paste",
+      "32 oz beef broth",
+      "2 Tablespoons Worcestershire sauce",
+      "2 cups baby carrots",
+      "4-5 small red potatoes (cut into bite-sized pieces, about 3 cups)",
+      "1 tablespoon dried parsley",
+      "1 teaspoon oregano",
+      "1 cups frozen peas",
+      "1 cup frozen corn",
+      "1/4 cup flour",
+      "1/4 cup water"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Put everything except the peas, corn, flour and water in a 6-quart slow cooker. Cook on low 10 hours or high 6 to 7 hours.",
+      "About 30 minutes before serving, stir the flour and water together and stir it into the stew to thicken it.",
+      "Add the peas and corn, cover, and cook 30 minutes more."
+    ] }
+  ],
+  "notes": {
+    "author": [],
+    "readers": [
+      "Some found it too tomato-y: try half the tomato paste for a more traditional stew. Some also cut the Worcestershire a little.",
+      "If the vegetables are still hard, put them on the bottom and around the sides of the pot. Cut them bigger if adding at the start so they don't go mushy.",
+      "Flouring and searing the beef first adds depth. Mushrooms, a splash of red wine or sherry, or barley (about an hour before the end) are popular additions.",
+      "Cornstarch (half as much) or instant potato flakes can thicken it instead of flour.",
+      "Venison stew meat works mixed with the beef."
+    ]
+  },
+  "source": { "site": "Family Fresh Meals", "author": "Corey", "url": "http://www.familyfreshmeals.com/2013/10/best-crockpot-beef-stew.html", "copied": "2026-12-20" }
+}

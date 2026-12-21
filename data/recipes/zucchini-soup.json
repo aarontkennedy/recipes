@@ -1,0 +1,36 @@
+{
+  "id": "zucchini-soup",
+  "title": "Five-Ingredient Cream of Zucchini Soup",
+  "summary": "Zucchini, onion and garlic simmered in broth and blended with a spoonful of sour cream. Light, quick, and a good use for a glut of zucchini.",
+  "tags": ["soup", "zucchini", "quick", "low carb"],
+  "serves": 4,
+  "time": { "prep": 5, "cook": 20, "total": 25 },
+  "ingredients": [
+    { "items": [
+      "1/2 small onion (quartered)",
+      "2 cloves garlic",
+      "3 medium zucchini (skin on cut in large chunks)",
+      "32 oz reduced sodium Swanson chicken broth (or vegetable)",
+      "2 tbsp reduced fat sour cream",
+      "kosher salt and black pepper to taste",
+      "fresh grated parmesan cheese if desired for topping (optional)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Bring the broth, onion, garlic and zucchini to a boil in a large pot over medium heat.",
+      "Lower the heat, cover, and simmer about 20 minutes until tender.",
+      "Off the heat, blend with a stick blender, add the sour cream, and blend again until smooth.",
+      "Season with salt and pepper and serve hot, with Parmesan if you like."
+    ] }
+  ],
+  "notes": {
+    "author": [],
+    "readers": [
+      "Regular sour cream and broth work just as well.",
+      "For more protein, add rinsed chickpeas, shredded chicken or a little Greek yogurt.",
+      "Parmesan on top, or Parmesan crisps, is the favorite finish."
+    ]
+  },
+  "source": { "site": "Skinnytaste", "url": "https://www.skinnytaste.com/cream-of-zucchini-soup-1-ww-point/", "copied": "2026-12-20" }
+}

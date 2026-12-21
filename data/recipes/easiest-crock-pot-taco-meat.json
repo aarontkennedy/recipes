@@ -1,0 +1,38 @@
+{
+  "id": "easiest-crock-pot-taco-meat",
+  "title": "Easiest Crock Pot Taco Meat",
+  "summary": "A big batch of spiced taco meat that cooks itself, for tacos, burritos and salads, and freezes well.",
+  "tags": ["beef", "slow cooker", "mexican", "make ahead"],
+  "serves": 16,
+  "time": { "prep": 10, "cook": 480, "total": 490 },
+  "ingredients": [
+    { "items": [
+      "4 pounds grass-fed ground beef or ground bison",
+      "1 large onion finely minced",
+      "10 cloves garlic, finely minced",
+      "1 cup strained tomatoes",
+      "1/4 cup gluten-free Worcestershire",
+      "6 tbsp. taco seasoning or Mexican seasoning",
+      "1 jalapeno, finely minced",
+      "1 1/2 tsp. garlic powder",
+      "1 1/2 tsp. onion powder",
+      "1 tsp. ground cumin",
+      "1 tsp. ground coriander",
+      "1 tsp. sea salt"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Put everything in the slow cooker and stir well, breaking up the meat.",
+      "Cook on low 6 to 10 hours, stirring now and then if you're around.",
+      "Use it for tacos, burritos, quesadillas or taco salad, and freeze the rest in meal-size portions."
+    ] }
+  ],
+  "notes": {
+    "author": ["It freezes very well, for quick dinners later."],
+    "readers": [
+      "A reader who never cooked ahead now does: it's good straight from the pot and from the freezer."
+    ]
+  },
+  "source": { "site": "Delicious Obsessions", "author": "Jessica Espinoza", "url": "http://www.deliciousobsessions.com/2014/01/easiest-crock-pot-taco-meat/", "copied": "2026-12-20" }
+}

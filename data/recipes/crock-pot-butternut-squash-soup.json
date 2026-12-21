@@ -1,0 +1,41 @@
+{
+  "id": "crock-pot-butternut-squash-soup",
+  "title": "Crock-Pot Butternut Squash Soup",
+  "summary": "Set-and-forget butternut squash soup with thyme, sage and a pinch of cayenne, blended smooth.",
+  "tags": ["soup", "slow cooker", "butternut squash", "vegetarian"],
+  "serves": 6,
+  "time": { "prep": 10, "total": 260 },
+  "ingredients": [
+    { "items": [
+      "1 large butternut squash, peeled and cut into large cubes (about 8 cups)",
+      "1 large onion, chopped",
+      "1 carrot, peeled and chopped",
+      "3 cloves garlic, minced",
+      "4 sprigs thyme",
+      "1 sprig sage",
+      "3 c. low-sodium chicken (or vegetable) broth",
+      "Kosher salt",
+      "Freshly ground black pepper",
+      "Pinch of cayenne",
+      "Heavy cream, for serving",
+      "Freshly chopped parsley, for garnish"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Put the squash, onion, carrot, garlic, thyme and sage in a large slow cooker. Pour in the broth and season with salt, pepper and the cayenne.",
+      "Cover and cook until the squash is very soft: 8 hours on low or 4 on high.",
+      "Fish out the herb stems and blend the soup smooth with an immersion blender.",
+      "Stir in a little cream and top with parsley."
+    ] }
+  ],
+  "notes": {
+    "author": ["Start it in the morning and dinner's nearly done when you get home."],
+    "readers": [
+      "Opinions are split: many love it, but some found it bland. Those who make it often add much more cayenne and a bit more garlic.",
+      "A few prefer roasting the squash first for a deeper flavor.",
+      "It's fine without the carrot, and pumpkin pie spice in place of the sage and cayenne was liked."
+    ]
+  },
+  "source": { "site": "Delish", "author": "Lauren Miyashiro", "url": "https://www.delish.com/holiday-recipes/thanksgiving/a22628729/easy-crockpot-butternut-squash-soup-recipe/", "copied": "2026-12-20" }
+}

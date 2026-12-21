@@ -1,0 +1,37 @@
+{
+  "id": "currant-pie",
+  "title": "Currant Pie",
+  "summary": "Tart fresh currants in a pie shell, under a crumb topping or a second crust.",
+  "tags": ["dessert", "baking", "fruit", "pie"],
+  "makes": "one 9-inch pie",
+  "time": { "cook": 40 },
+  "ingredients": [
+    { "section": "Filling", "items": [
+      "9-inch pastry shell",
+      "1 cup cane sugar or honey",
+      "3 tbsp whole wheat flour",
+      "3 cups currants",
+      "⅓ cup water"
+    ] },
+    { "section": "Crumb topping", "items": [
+      "1 cup whole wheat flour",
+      "½ cup cane sugar",
+      "½ cup chopped nuts (optional)",
+      "3 tbsp butter",
+      "1 tbsp olive oil or coconut oil"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 425°F and have the pie crust ready, homemade or bought.",
+      "Sprinkle a little of the filling sugar over the bottom of the crust. Mix the rest with the 3 tablespoons of flour, then stir in the currants and water and pour it all into the crust.",
+      "For the topping, mix the flour, sugar and nuts. Cut in the butter and oil with two knives until crumbly, and scatter it over the filling. (Or cover with a second crust with a few slits cut in it.)",
+      "Bake 10 minutes at 425°F, then lower to 350°F and bake 25 to 30 minutes more."
+    ] }
+  ],
+  "notes": {
+    "author": ["The same pie works with wineberries."],
+    "readers": []
+  },
+  "source": { "site": "Life From Scratch", "author": "Maria", "url": "https://lifefromscratch.com/2017/07/currant-pie/", "copied": "2026-12-20" }
+}

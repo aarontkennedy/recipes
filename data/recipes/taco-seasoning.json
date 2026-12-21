@@ -1,0 +1,46 @@
+{
+  "id": "taco-seasoning",
+  "title": "Easy Taco Seasoning (I Wash You Dry)",
+  "summary": "A two-minute pantry spice mix for a pound of taco meat, with the author's quick taco meat method.",
+  "tags": ["seasoning", "mexican", "quick", "make ahead"],
+  "makes": "about 2½ tablespoons",
+  "time": { "prep": 2, "total": 2 },
+  "ingredients": [
+    { "items": [
+      "1 tbsp Chili Powder",
+      "1 tsp ground cumin",
+      "1 tsp salt",
+      "1/2 tsp paprika",
+      "1/4 tsp garlic powder",
+      "1/4 tsp onion powder",
+      "1/4 tsp dried oregano",
+      "1/4 tsp black pepper",
+      "pinch of red pepper flakes"
+    ] },
+    { "section": "For taco meat", "items": [
+      "1 pound ground beef",
+      "1/2 white onion, diced",
+      "1 cup tomato sauce"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Mix all the spices and keep in an airtight container somewhere cool and dry, up to 3 months."
+    ] },
+    { "section": "Taco meat", "items": [
+      "Brown the beef with the onion until crumbled and no longer pink. Drain off the fat.",
+      "Stir in the whole batch of seasoning and the tomato sauce and cook until slightly thickened."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Easy to double or triple for a jar on hand.",
+      "Use plain chili powder, not a blend."
+    ],
+    "readers": [
+      "Readers say it beats the packets. A couple found it a bit salty, so cut the salt if you're sensitive to it.",
+      "For more kick, add a pinch of a hotter chili powder."
+    ]
+  },
+  "source": { "site": "I Wash You Dry", "author": "Shawn Syphus", "url": "https://iwashyoudry.com/easy-homemade-taco-seasoning-recipe/", "copied": "2026-12-20" }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "venison-chili",
+  "title": "Award-Winning Venison Chili",
+  "summary": "Ground venison chili with two kinds of beans, brightened with fresh orange and lime and a hint of cinnamon.",
+  "tags": ["venison", "wild game", "chili", "beans", "dinner"],
+  "serves": 6,
+  "time": { "prep": 15, "cook": 60, "total": 75 },
+  "ingredients": [
+    { "items": [
+      "1 Tbsp. olive oil",
+      "1 yellow onion, diced",
+      "2 green bell peppers, diced",
+      "1 lb. ground venison",
+      "4-5 garlic cloves, minced",
+      "2 Tbsp. chili powder",
+      "1 Tbsp. cumin",
+      "1 tsp. paprika",
+      "½ tsp. cinnamon (optional)",
+      "1 and ½ tsp. salt",
+      "½ tsp. pepper",
+      "3 Tbsp. tomato paste",
+      "1 tsp. Worcestershire sauce",
+      "1 orange, juiced",
+      "1 lime, juiced",
+      "1 and 1/2 cups venison or beef stock*",
+      "28 oz. diced tomatoes, drained",
+      "15 oz. black beans, drained and rinsed",
+      "15 oz. kidney beans, drained and rinsed"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oil in a large pot over medium. Cook the onion and peppers 5 to 7 minutes, until the onion browns at the edges. Add the venison and brown it.",
+      "Add the garlic, chili powder, cumin, paprika, cinnamon, salt and pepper and cook 1 to 2 minutes. Stir in the tomato paste for another minute.",
+      "Pour in the Worcestershire, orange juice and lime juice and scrape up the bottom of the pot. Add the stock, tomatoes and beans.",
+      "Bring to a boil, then simmer on low, partly covered, at least 30 minutes or all day. If it's going longer than an hour, cover it fully so it doesn't dry out.",
+      "Serve with your favorite chili toppings."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "*Try 12 ounces of beer (a lager or stout, or pumpkin ale in the fall) in place of the stock.",
+      "The cinnamon is just a subtle hint; you can leave it out."
+    ],
+    "readers": [
+      "Readers say the citrus and cinnamon take away any gamey taste, and family members didn't notice it was deer.",
+      "It's worked with elk and bighorn sheep, in the slow cooker, and doubled for the freezer.",
+      "Other bell peppers are fine, and a couple of jalapeños add heat. Sliced chicken sausage stirred in at the end adds more meat."
+    ]
+  },
+  "source": { "site": "Miss Allie's Kitchen", "author": "Miss AK", "url": "https://www.missallieskitchen.com/venison-chili/", "copied": "2026-12-20" }
+}

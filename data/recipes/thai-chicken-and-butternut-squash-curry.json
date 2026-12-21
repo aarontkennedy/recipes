@@ -1,0 +1,53 @@
+{
+  "id": "thai-chicken-and-butternut-squash-curry",
+  "title": "Thai Chicken and Butternut Squash Curry",
+  "summary": "Chicken thighs and squash in red curry with coconut milk, peanut butter and tomatoes. Stove top, slow cooker or pressure cooker.",
+  "tags": ["chicken", "curry", "butternut squash", "dinner", "slow cooker"],
+  "serves": 8,
+  "time": { "prep": 10, "cook": 30, "total": 40 },
+  "ingredients": [
+    { "items": [
+      "1 pound butternut squash (peeled and chopped into smallish cubes)",
+      "1 teaspoon chili powder",
+      "1 teaspoon curry powder",
+      "½ teaspoon turmeric",
+      "6 cloves garlic (crushed)",
+      "2 inches fresh ginger (peeled and chopped finely)",
+      "2 pounds chicken thighs (chopped into small pieces)",
+      "14 ounces coconut milk (1 can)",
+      "3 tablespoons peanut butter (crunchy or smooth)",
+      "3 tablespoons Thai red curry paste (good quality – authentic Thai brands are good)",
+      "1 tablespoon honey",
+      "28 ounces chopped tomatoes (2 x 14 ounce / 400 gram cans)",
+      "fresh coriander / cilantro, crushed peanuts & natural yogurt (I use Greek yogurt)",
+      "rice & poppadoms"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Toss the squash with the chili powder, curry powder and turmeric.",
+      "Heat a good drizzle of oil in a very large pan. Cook the garlic and ginger a couple of minutes, then add the chicken for about 2 minutes, until white.",
+      "Push the chicken aside and stir the coconut milk, peanut butter, curry paste and honey together in the pan. Add the tomatoes and the spiced squash.",
+      "Simmer about 30 minutes, lid on for the first half and off for the second, until the chicken is cooked and the squash is tender.",
+      "Mash about half the squash into the sauce to thicken it.",
+      "Serve over rice with cilantro and peanuts, and yogurt and poppadoms on the side if you like."
+    ] },
+    { "section": "Slow cooker or pressure cooker", "items": [
+      "Use 1 can of tomatoes plus 1 tablespoon tomato paste. Cook 6 to 8 hours on low, or 7 minutes at high pressure with a quick release. Mash in the squash before serving."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "It's fairly spicy. Authentic Thai curry pastes are hottest, so go easier on the paste and chili powder the first time. Milder supermarket pastes may need more.",
+      "Any pumpkin works in place of butternut (about half a small one), as does frozen pre-cut squash. Anywhere from 1 to 1½ pounds is fine.",
+      "Chicken breast works: add it about 10 minutes before the end so it stays moist.",
+      "Freezes well for up to 3 months."
+    ],
+    "readers": [
+      "There's no salt in the recipe; add some at the end to taste.",
+      "Sweet potato, yellow curry paste, fresh tomatoes and tofu in place of chicken all worked for readers. It's a good home for leftover vegetables.",
+      "Cut the squash small so it cooks through in time."
+    ]
+  },
+  "source": { "site": "Scrummy Lane", "url": "https://scrummylane.com/chicken-and-butternut-squash-satay-curry/", "copied": "2026-12-20" }
+}

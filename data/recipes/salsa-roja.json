@@ -1,0 +1,35 @@
+{
+  "id": "salsa-roja",
+  "title": "Salsa Roja",
+  "summary": "Blended tomato, garlic and jalapeño, quickly cooked, then stirred with fresh onion and cilantro.",
+  "tags": ["mexican", "condiment", "appetizer", "vegetarian", "quick"],
+  "makes": "about 2 cups",
+  "time": { "prep": 10, "cook": 5, "total": 15 },
+  "ingredients": [
+    { "items": [
+      "3 Tomatoes",
+      "1/4 Onion",
+      "1/4 bunch of cilantro",
+      "1 clove of garlic",
+      "1 jalapeno",
+      "olive oil",
+      "salt to taste"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Blend the tomatoes, garlic and jalapeño.",
+      "Finely dice the onion and chop the cilantro.",
+      "Heat a little olive oil in a frying pan, add the tomato mixture, and bring it to a boil over medium-high. Take it off the heat as soon as it boils.",
+      "Pour into a bowl, stir in the onion and cilantro, and salt to taste."
+    ] }
+  ],
+  "notes": {
+    "author": [],
+    "readers": [
+      "Roma tomatoes can make it watery. A 14-ounce can of tomatoes worked well for one reader.",
+      "Readers compare it to their favorite Mexican restaurant's salsa, and some make four batches at a time."
+    ]
+  },
+  "source": { "site": "My Latina Table", "url": "https://www.mylatinatable.com/salsa-recipe-mexican-salsa-roja/", "copied": "2026-12-20" }
+}

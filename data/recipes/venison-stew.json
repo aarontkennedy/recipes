@@ -1,0 +1,50 @@
+{
+  "id": "venison-stew",
+  "title": "Venison Stew",
+  "summary": "Stovetop venison stew with potatoes, carrots and herbes de Provence, simmered until the meat falls apart.",
+  "tags": ["venison", "wild game", "stew", "dinner"],
+  "serves": 6,
+  "time": { "prep": 15, "cook": 120, "total": 135 },
+  "ingredients": [
+    { "items": [
+      "1 lb. venison, diced with all sinew removed – I used leg meat*",
+      "1 Tbsp. olive oil",
+      "2 and 1/2 cups diced potatoes, I left the skin on (about 3 medium potatoes)",
+      "2 cups diced carrots",
+      "1 cup diced celery",
+      "1 large onion, diced",
+      "2 garlic cloves, minced",
+      "2 tsp. herbs de Provence*",
+      "1 tsp. salt",
+      "3/4 tsp. black pepper",
+      "1 15 oz. can diced tomatoes",
+      "4 cups unsalted beef stock or venison stock",
+      "3-4 dashes Worcestershire sauce"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Cut the venison into bite-size pieces, trimming off all the silvery sinew: left on, it turns tough.",
+      "Heat the oil in a large pot or Dutch oven over medium-high. Brown the venison for 5 to 7 minutes, then lift it out.",
+      "Lower the heat to medium. Cook the potatoes, carrots, celery and onion for 8 to 10 minutes, until starting to soften.",
+      "Stir in the garlic, herbes de Provence, salt and pepper for a minute. Add the tomatoes, stock and Worcestershire, return the venison, and bring to a boil.",
+      "Cover, turn the heat to low, and simmer 1 to 2 hours, until the venison is tender. Serve hot, ideally with crusty bread."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Any cut works, and beef does too. Tough leg meat is what this recipe is made for.",
+      "Slow cooker: brown the venison in a pan, then put everything in the slow cooker for 4 to 5 hours on high or 8 on low.",
+      "No herbes de Provence? Use Italian seasoning.",
+      "Serves 6 to 8."
+    ],
+    "readers": [
+      "Very popular: many call it the most tender venison they've made, and it wins over picky eaters. It doubles and triples well for freezing or sharing.",
+      "If you worry about mushy potatoes, add them for the last 20 to 25 minutes.",
+      "Extras that worked: frying bacon first and browning the meat in its fat, a splash of red wine, a little cornstarch to thicken, Italian sausage, butternut squash, turnips or parsnips, or a packet of onion soup mix.",
+      "Moose works in place of venison. Rotel can stand in for the diced tomatoes; without tomatoes, one reader used ketchup.",
+      "It's even better the next day."
+    ]
+  },
+  "source": { "site": "Miss Allie's Kitchen", "url": "https://www.missallieskitchen.com/venison-stew/", "copied": "2026-12-20" }
+}

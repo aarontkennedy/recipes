@@ -1,0 +1,38 @@
+{
+  "id": "aronia-berry-syrup",
+  "title": "Aronia Berry Syrup",
+  "summary": "A tart, deep purple syrup from aronia (chokeberries), canned in pint jars.",
+  "tags": ["preserving", "canning", "fruit", "breakfast"],
+  "makes": "3 pint jars",
+  "time": { "prep": 10, "cook": 60, "total": 70 },
+  "ingredients": [
+    { "items": [
+      "2 Quarts Aronia Berries",
+      "6 Cups Water",
+      "1 Tbsp Lemon Zest",
+      "3 Cups Sugar",
+      "2 Tbsp Lemon Juice"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Wash the berries and mash them well.",
+      "Add 2 cups of the water and simmer 5 minutes.",
+      "Strain through cheesecloth in a strainer into a large bowl, to get the juice.",
+      "In a saucepan, boil the sugar with the other 4 cups of water until it reaches 230°F.",
+      "Stir in the aronia juice and the lemon juice.",
+      "Ladle into sterilized canning jars, leaving ¼ inch of headspace, and put on the lids.",
+      "Process in a boiling-water canner for 10 minutes."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "The ingredients list lemon zest, but the steps never say when to add it: stir it in with the lemon juice.",
+      "The author plans to try honey in place of the sugar next time."
+    ],
+    "readers": [
+      "A reader suggests sweetening with honey, and adding lemon, cinnamon sticks and cloves the way they make elderberry syrup."
+    ]
+  },
+  "source": { "site": "Rough and Tumble Farmhouse", "author": "Kelsey", "url": "https://roughandtumblefarmhouse.com/aronia-berry-syrup/", "copied": "2026-12-20" }
+}

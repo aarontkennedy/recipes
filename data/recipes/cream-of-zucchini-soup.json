@@ -1,0 +1,43 @@
+{
+  "id": "cream-of-zucchini-soup",
+  "title": "Cream of Zucchini Soup",
+  "summary": "Silky zucchini and potato soup with no cream, finished with yogurt, lemon and dill. Good warm or cold.",
+  "tags": ["soup", "vegetarian", "zucchini", "quick"],
+  "serves": 4,
+  "time": { "prep": 10, "cook": 20, "total": 30 },
+  "ingredients": [
+    { "items": [
+      "4 medium sized zucchini (approximately 1 ½ lbs, peeled & cut into 3 inch pieces)",
+      "1 small onion (peeled and cut into half)",
+      "1 medium-sized (5 oz.) Yukon gold potato, peeled and cut into chunks",
+      "2 cloves garlic (peeled)",
+      "4 cups of vegetable broth (or chicken broth*)",
+      "1 teaspoon Kosher salt",
+      "½ teaspoon black pepper",
+      "1 cup Greek Yogurt Sauce (or a few dollops of sour cream)",
+      "4 tablespoons Lemon Juice (Freshly squeezed)",
+      "2 tablespoon fresh dill or fresh parsley (chopped)",
+      "extra virgin olive oil"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Put the zucchini, onion, potato, garlic, broth, salt and pepper in a covered saucepan over medium-high heat.",
+      "Bring to a boil, then simmer 20 to 25 minutes, until the zucchini and potato are soft.",
+      "Off the heat, blend until completely smooth, with an immersion blender or in batches in a blender.",
+      "Serve topped with a spoonful of yogurt sauce or sour cream, a drizzle of olive oil, a squeeze of lemon and the herbs."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "No need to peel summer zucchini: the skin is thin. Just wash it well.",
+      "With chicken broth, use 2 cups broth and 2 cups water, or the chicken taste takes over. Serving it cold? Use vegetable broth.",
+      "Keeps 3 to 4 days in the fridge. Freezes for a month: cool it first, then thaw overnight in the fridge and reheat in a pan.",
+      "The yogurt sauce is a separate recipe on the original site; sour cream is the easy stand-in."
+    ],
+    "readers": [
+      "Readers find it tasty and simple. Coconut yogurt should work for a vegan version."
+    ]
+  },
+  "source": { "site": "Foolproof Living", "author": "Ice", "url": "https://foolproofliving.com/zucchini-soup/", "copied": "2026-12-20" }
+}

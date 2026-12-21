@@ -1,0 +1,68 @@
+{
+  "id": "last-minute-chicken",
+  "title": "Last Minute Chicken",
+  "summary": "Chicken thighs rubbed with a quick pantry spice mix, then grilled in a pan or broiled.",
+  "tags": [
+    "chicken",
+    "dinner",
+    "quick"
+  ],
+  "serves": 10,
+  "time": {
+    "prep": 5,
+    "cook": 10,
+    "total": 15
+  },
+  "ingredients": [
+    {
+      "items": [
+        "2 tsp garlic powder",
+        "1 1/2 tsp onion powder",
+        "2 tsp paprika OR smoked paprika",
+        "2 tsp dried oregano",
+        "1 1/2 tsp black pepper",
+        "1 tsp salt",
+        "3 lbs. boneless skinless chicken thighs",
+        "1 tbsp olive oil",
+        "2 tbsp fresh cilantro (chopped, optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Mix the garlic powder, onion powder, paprika, oregano, pepper and salt. Sprinkle half over one side of the chicken, turn the pieces, and sprinkle on the rest. Rub it in to coat."
+      ]
+    },
+    {
+      "section": "In a grill pan (or broil instead, below)",
+      "items": [
+        "Heat a nonstick grill pan over medium and drizzle in the oil.",
+        "Lay in half the chicken with space between pieces. Leave it alone for 5 minutes, then flip and cook 3 to 5 minutes more until cooked through. Repeat with the rest."
+      ]
+    },
+    {
+      "section": "Under the broiler",
+      "items": [
+        "Heat the broiler with a rack 6 inches below it. Set a wire rack on a large baking tray and lay the chicken on it.",
+        "Broil 6 minutes, turn the pieces, and broil 5 to 6 minutes more.",
+        "Rest 5 minutes, then scatter with cilantro if you like."
+      ]
+    }
+  ],
+  "notes": {
+    "author": [
+      "The grill pan and broiler are two different ways to cook it: pick one, not both.",
+      "Chicken breasts work too, but cook faster depending on thickness, so watch them."
+    ],
+    "readers": [
+      "The spices look plain, but readers were surprised how good it is: one said it tastes like a whole roast chicken."
+    ]
+  },
+  "source": {
+    "site": "I Wash You Dry",
+    "author": "Shawn Syphus",
+    "url": "https://iwashyoudry.com/last-minute-chicken-recipe/",
+    "copied": "2026-12-20"
+  }
+}

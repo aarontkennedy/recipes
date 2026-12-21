@@ -1,0 +1,47 @@
+{
+  "id": "baseball-sauerkraut",
+  "title": "Baseball Sauerkraut",
+  "summary": "A tangy, relish-like sauerkraut with onion, red pepper, jalapeño and spices. Great on hot dogs and burgers.",
+  "tags": ["fermenting", "preserving", "condiment", "vegetarian"],
+  "makes": "1 quart jar",
+  "time": { "prep": 30 },
+  "ingredients": [
+    { "items": [
+      "1 small head fresh green cabbage (1-1½ pounds)",
+      "2 white onions (baseball sized!)",
+      "1 sweet red pepper",
+      "1 jalapeno pepper",
+      "1 tablespoon paprika powder",
+      "1/2 teaspoon mustard seeds",
+      "1/2 teaspoon celery seeds",
+      "1 tablespoon (15 ml) iodine-free salt (fine-grain) (2%)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Set a large bowl on a kitchen scale and zero it. Weighing gets the salt right, which is what makes fermenting work.",
+      "Finely dice the onions and add them. Seed and finely dice both peppers (leave the jalapeño seeds in for more heat) and add them, with the paprika, mustard seeds and celery seeds.",
+      "Pull off the cabbage's tired outer leaves, saving one clean leaf. Quarter the cabbage and slice it into thin ribbons, adding it to the bowl until everything weighs 1¾ pounds (800 g).",
+      "Sprinkle in the salt and mix. Squeeze and massage it for 2 to 5 minutes, until it shrinks and a puddle of brine collects when you tilt the bowl.",
+      "Pack it into a quart wide-mouth jar a handful at a time, pressing down hard so the brine rises over the top and no air pockets remain. Leave at least an inch of space at the top, and pour in any brine left in the bowl.",
+      "Lay the saved cabbage leaf on top, weigh it down with a small jelly jar or fermenting weight, and screw a lid on loosely so gas can escape. Label it with the date.",
+      "Stand the jar in a shallow dish, out of direct sun, to ferment. Taste after a week; leave it up to 4 weeks for more sourness.",
+      "When it tastes right, take out the weight, clean the rim, close the lid tightly and refrigerate. It keeps for a year or more."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "White onions are sharper than yellow; any will do.",
+      "If jalapeño burns your hands, wear thin gloves or mix and pack with a spoon, and add the jalapeño last, after the brine forms.",
+      "It's strong, like a relish: eat it a forkful at a time. Good on hot dogs and burgers, in egg, tuna, potato or macaroni salad, and in deviled eggs.",
+      "If the flavor's too intense, leave it in the fridge a month or two to mellow."
+    ],
+    "readers": [
+      "Readers love the flavor; one called it their new favorite. It's good on poached eggs too.",
+      "Big onions can make it more than half flavorings. It still works, but you may need extra cabbage and salt to make enough brine.",
+      "Smoked paprika is a good swap, and fenugreek worked in place of celery seed.",
+      "Chopping it all fine in a food processor (S blade) makes it even more like relish."
+    ]
+  },
+  "source": { "site": "MakeSauerkraut", "author": "Holly Howe", "url": "https://www.makesauerkraut.com/baseball-sauerkraut/", "copied": "2026-12-20" }
+}

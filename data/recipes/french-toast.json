@@ -1,0 +1,30 @@
+{
+  "id": "french-toast",
+  "title": "Easy French Toast",
+  "summary": "Classic French toast with vanilla and cinnamon, in ten minutes.",
+  "tags": ["breakfast", "quick"],
+  "serves": 4,
+  "time": { "prep": 5, "cook": 5, "total": 10 },
+  "ingredients": [
+    { "items": [
+      "1 egg",
+      "1 teaspoon McCormick® All Natural Pure Vanilla Extract",
+      "1/2 teaspoon McCormick® Ground Cinnamon",
+      "1/4 cup milk",
+      "4 slices hearty sandwich bread"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Whisk the egg, vanilla and cinnamon in a shallow dish, then stir in the milk.",
+      "Dip each slice of bread, turning to coat both sides.",
+      "Cook on a lightly greased nonstick griddle or skillet over medium heat until browned on both sides and cooked through.",
+      "Serve with butter, powdered sugar, fresh fruit or syrup."
+    ] }
+  ],
+  "notes": {
+    "author": ["Any hearty bread works: sourdough, challah and brioche are all good."],
+    "readers": []
+  },
+  "source": { "site": "McCormick", "url": "https://www.mccormick.com/recipes/breakfast-brunch/quick-and-easy-french-toast", "copied": "2026-12-20" }
+}

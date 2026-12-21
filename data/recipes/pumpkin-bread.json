@@ -1,0 +1,47 @@
+{
+  "id": "pumpkin-bread",
+  "title": "Pumpkin Bread",
+  "summary": "Two loaves of moist, well-spiced pumpkin bread with cloves, cinnamon and nutmeg.",
+  "tags": ["baking", "bread", "breakfast"],
+  "serves": 24,
+  "makes": "2 loaves",
+  "time": { "prep": 20, "cook": 65, "total": 90 },
+  "ingredients": [
+    { "items": [
+      "2 cups all-purpose flour (spooned into measuring cup and leveled-off)",
+      "½ teaspoon salt",
+      "1 teaspoon baking soda",
+      "½ teaspoon baking powder",
+      "1 teaspoon ground cloves",
+      "1 teaspoon ground cinnamon",
+      "1 teaspoon ground nutmeg",
+      "3/4 cup (1½ sticks) unsalted butter, softened",
+      "2 cups sugar",
+      "2 large eggs",
+      "1 (15-oz) can 100% pure pumpkin (I use Libby's)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 325°F with a rack in the middle. Butter and flour two 8×4-inch loaf pans, or use baking spray with flour.",
+      "Whisk the flour, salt, baking soda, baking powder, cloves, cinnamon and nutmeg together in a bowl.",
+      "With a mixer, beat the butter and sugar just until combined. Beat in the eggs one at a time, then keep beating a few minutes until light and fluffy.",
+      "Beat in the pumpkin. It may look curdled; that's fine.",
+      "On low speed, mix in the flour mixture just until combined.",
+      "Divide between the pans and bake 65 to 75 minutes, until a tester in the middle comes out clean.",
+      "Cool 10 minutes in the pans, then turn out onto a rack to cool completely."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Spoon the flour into the cup and level it off: scooping packs in too much, which makes it dry."
+    ],
+    "readers": [
+      "Most love it, and several bake it every week or make dozens as gifts.",
+      "The common complaints are that it's crumbly and very sweet. Some cut the sugar (by up to half); one adds an extra ½ teaspoon of baking powder for a better rise.",
+      "A runnier canned pumpkin than Libby's may be what makes it crumbly.",
+      "Chocolate chips are a popular addition."
+    ]
+  },
+  "source": { "site": "Once Upon a Chef", "author": "Jennifer Segal", "url": "https://www.onceuponachef.com/recipes/spiced-pumpkin-bread.html", "copied": "2026-12-20" }
+}

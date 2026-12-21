@@ -1,0 +1,26 @@
+{
+  "id": "lavashak-fruit-leather",
+  "title": "Lavashak (Fruit Leather)",
+  "summary": "Persian fruit leather: stone fruit cooked down, puréed and dried slowly in the oven.",
+  "tags": ["fruit", "dehydrating", "preserving", "snack"],
+  "ingredients": [
+    { "items": [
+      "5 lbs stone fruit",
+      "1/2 cup water"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 170°F.",
+      "Wash the fruit and cut it in half.",
+      "Cook the fruit and water in a large pot over medium-low, stirring now and then, until it has completely broken down.",
+      "Let it cool, then blend smooth in a food processor or blender.",
+      "Spread it ½ inch thick on a baking sheet lined with parchment or a silicone mat.",
+      "Dry in the oven 5 to 6 hours, until it's no longer tacky.",
+      "Peel it off the liner and cut into 2-inch strips. Roll each strip up in parchment and tie with twine.",
+      "Store in an airtight container."
+    ] }
+  ],
+  "notes": { "author": [], "readers": [] },
+  "source": { "site": "Honestly Yum", "url": "https://honestlyyum.com/10862/lavashak-fruit-leather/", "copied": "2026-12-20" }
+}

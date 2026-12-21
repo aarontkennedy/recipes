@@ -1,0 +1,59 @@
+{
+  "id": "best-cherry-crisp",
+  "title": "Cherry Crisp",
+  "summary": "Fresh or frozen cherries under a buttery oat and cinnamon topping. On the table in an hour.",
+  "tags": ["dessert", "baking", "fruit"],
+  "serves": 8,
+  "time": { "prep": 25, "cook": 35, "total": 60 },
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "5 cups sweet or sour cherries (pitted, about 4 3/4 pounds; fresh or frozen and thawed)",
+        "1/3 cup granulated sugar",
+        "2 tablespoons cornstarch",
+        "1 tablespoon fresh lemon juice",
+        "1/2 teaspoon pure vanilla extract",
+        "1/4 teaspoon pure almond extract"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "1 cup old fashioned rolled oats",
+        "1/3 cup all purpose flour",
+        "1/3 whole wheat flour",
+        "1/2 cup lightly packed brown sugar (light or dark)",
+        "1 teaspoon ground cinnamon",
+        "1/2 teaspoon kosher salt",
+        "1/2 cup unsalted butter (1 stick), melted"
+      ]
+    },
+    { "section": "To serve", "items": ["Vanilla ice cream, whipped cream, or yogurt"] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 375°F with a rack in the middle. Grease a 9×9-inch or 11×7-inch baking dish.",
+      "Toss the cherries gently with the sugar, cornstarch, lemon juice, vanilla and almond extract. Spread them in the dish, with any juice left in the bowl.",
+      "In another bowl, mix the oats, both flours, brown sugar, cinnamon and salt. Stir in the melted butter until it's all evenly damp.",
+      "Scatter the topping evenly over the cherries.",
+      "Bake 30 to 40 minutes, until the filling bubbles and the top is golden. Let it sit 10 minutes, then serve warm with ice cream, whipped cream or yogurt."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "The topping's whole wheat flour is listed as \"1/3\" with no unit: it's 1/3 cup, like the all-purpose flour.",
+      "With sour cherries, add 2 more tablespoons of sugar to the filling.",
+      "Keeps covered in the fridge for 3 days. Rewarm in a 350°F oven to crisp the topping again (the microwave works in a pinch).",
+      "Freezes for up to 3 months once baked; thaw overnight in the fridge before reheating. You can also assemble it a day ahead and keep it in the fridge unbaked."
+    ],
+    "readers": [
+      "Many make it every summer with tart cherries (Door County, or their own trees) and call it a keeper; the almond extract gets a lot of praise.",
+      "Frozen tart cherries work well: thaw them in a pan over low heat and pour off some of the juice first.",
+      "Watch the amount: one reader found a 5 lb bag held far more than 5 cups. Go by the cups, not the pounds.",
+      "One found the filling and topping a bit dry and would halve the cornstarch and add more butter.",
+      "All-purpose flour in place of the whole wheat is fine. Half a cup of dark chocolate chips over the cherries was a hit, and it doubles easily for a crowd."
+    ]
+  },
+  "source": { "site": "Well Plated", "author": "Erin Clarke", "url": "https://www.wellplated.com/double-crust-cherry-crisp/", "copied": "2026-12-20" }
+}

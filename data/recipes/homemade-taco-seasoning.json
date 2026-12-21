@@ -1,0 +1,57 @@
+{
+  "id": "homemade-taco-seasoning",
+  "title": "Homemade Taco Seasoning (Food Renegade)",
+  "summary": "Pantry spices mixed to replace one store-bought taco packet. Enough for about a pound of meat.",
+  "tags": [
+    "seasoning",
+    "mexican",
+    "quick",
+    "make ahead"
+  ],
+  "makes": "a little over 2 tablespoons (one packet)",
+  "time": {
+    "prep": 5,
+    "total": 5
+  },
+  "ingredients": [
+    {
+      "items": [
+        "1 Tbsp. chili powder",
+        "1/4 tsp. garlic powder",
+        "1/4 tsp. onion powder",
+        "1/4 tsp. crushed red pepper flakes",
+        "1/4 tsp. dried oregano",
+        "1/2 tsp. paprika",
+        "1 1/2 tsp. ground cumin",
+        "1 tsp. sea salt",
+        "1 tsp. black pepper (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Stir all the spices together in a small bowl until even.",
+        "Keep in an airtight container in the pantry.",
+        "Use about 2 tablespoons per pound of meat, or to taste."
+      ]
+    }
+  ],
+  "notes": {
+    "author": [
+      "The black pepper is optional for anyone who finds the chili powder hot enough already."
+    ],
+    "readers": [
+      "Check your chili powder: many are already a blend with cumin, garlic and other spices. Pure ground chile gives you more control.",
+      "Readers use it on chickpeas, tofu, chicken, and taco salads or bowls as well as beef.",
+      "Out of cumin? One reader swapped in a mix of chili powder, coriander and curry powder.",
+      "Leave out the salt if you'd rather salt the dish to taste."
+    ]
+  },
+  "source": {
+    "site": "Food Renegade",
+    "author": "Kristen Michaelis",
+    "url": "http://www.foodrenegade.com/homemade-taco-seasoning/",
+    "copied": "2026-12-20"
+  }
+}

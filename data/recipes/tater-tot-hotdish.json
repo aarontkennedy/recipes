@@ -1,0 +1,53 @@
+{
+  "id": "tater-tot-hotdish",
+  "title": "Tater Tot Hotdish",
+  "summary": "The Minnesota classic: ground beef, vegetables and cream of mushroom soup under a layer of tater tots.",
+  "tags": [
+    "beef",
+    "dinner",
+    "casserole"
+  ],
+  "serves": 5,
+  "time": {
+    "prep": 10,
+    "cook": 60,
+    "total": 70
+  },
+  "ingredients": [
+    {
+      "items": [
+        "1 lb ground beef",
+        "1 (1 lb) package tater tots (you probably won't use the whole package, but this is usually the smallest size I can find)",
+        "2 (10 ounce) cans condensed cream of mushroom soup (or 3 cans if you want it extra creamy)",
+        "1 (14 ounce) can vegetables (or 2 cans, whatever kind you like, I like sweet corn, my mom uses green beans)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "items": [
+        "Heat the oven to 350°F.",
+        "Brown the beef, seasoning it as you like, and drain the fat. Spread it in a 2 to 2½-quart baking dish.",
+        "Drain the vegetables and spread them over the meat.",
+        "Spread the soup straight from the can over the top.",
+        "Cover with a layer of tater tots.",
+        "Bake uncovered 50 minutes. Top with shredded cheese as you serve."
+      ]
+    }
+  ],
+  "notes": {
+    "author": [],
+    "readers": [
+      "Many readers mix the soup with the beef and vegetables (or thin it with ½ can of milk) instead of layering it: undiluted soup can stay a thick layer over a dry bottom.",
+      "Season the beef well: salt, pepper, onion and garlic come up again and again. Cheese is a must for most.",
+      "Frozen mixed vegetables work fine. Swap in cream of chicken, bacon or cheddar soup if you don't like mushroom.",
+      "A 9×13 pan fits more tots; make sure they crisp up."
+    ]
+  },
+  "source": {
+    "site": "Food.com",
+    "author": "Buffington",
+    "url": "https://www.food.com/recipe/tater-tot-hotdish-292905",
+    "copied": "2026-12-20"
+  }
+}

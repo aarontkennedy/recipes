@@ -1,0 +1,53 @@
+{
+  "id": "red-lentil-chili-backpacking",
+  "title": "Red Lentil Chili (Backpacking)",
+  "summary": "A hearty vegetarian chili, dried at home and cooked up on the trail with water and a little oil.",
+  "tags": ["backpacking", "dehydrating", "vegetarian", "chili", "beans"],
+  "serves": 4,
+  "time": { "cook": 30 },
+  "ingredients": [
+    { "items": [
+      "1 tablespoon oil",
+      "1 cup diced onion",
+      "1 cup diced bell pepper",
+      "1 teaspoon salt (plus more to taste)",
+      "2 cups sliced zucchini",
+      "6 cloves garlic (minced)",
+      "1 tablespoon ground cumin",
+      "3 tablespoons chili powder",
+      "1 14oz can fire roasted diced tomatoes",
+      "1 14oz can kidney beans, drained",
+      "2 tablespoons tomato paste",
+      "2 + cups vegetable broth or water",
+      "1 cup red lentils",
+      "1 teaspoon sugar",
+      "1 teaspoon salt (plus more to taste)"
+    ] },
+    { "section": "To pack", "items": [
+      "3-4 tablespoons olive oil (1 tablespoon per serving)"
+    ] }
+  ],
+  "steps": [
+    { "section": "At home", "items": [
+      "Heat the oil in a large pot over medium. Cook the onion, pepper and first teaspoon of salt until starting to soften. Add the zucchini and cook until soft and golden in spots. Add the garlic, cumin and chili powder for about 30 seconds.",
+      "Stir in the tomatoes, beans, tomato paste and 2 cups broth. Bring to a simmer and add the lentils.",
+      "Simmer about 20 minutes, stirring now and then and adding water if needed, until the lentils are tender. Stir in the sugar and season to taste.",
+      "Spread thin and even on dehydrator trays lined with solid fruit-leather sheets. Dry at 135°F for 8 to 12 hours, until dry and crumbly.",
+      "Bag it up and keep somewhere cool and dark, or in the freezer for longer."
+    ] },
+    { "section": "In camp", "items": [
+      "Put the chili in a pot with about 1 cup of water per serving (enough to nearly cover) and 1 tablespoon oil per serving.",
+      "Bring to a boil, then simmer about 10 minutes, stirring often, until the beans and lentils are tender."
+    ] }
+  ],
+  "notes": {
+    "author": ["Let it soak a while before you light the stove: it cooks faster and saves fuel."],
+    "readers": [
+      "Overcook or lightly mash the beans before drying so their skins split; they rehydrate much better on the trail.",
+      "It also rehydrates with just boiling water poured over, covered for about 10 minutes.",
+      "Pack it in Mylar bags with an oxygen absorber for long storage.",
+      "Bring Fritos or tortilla chips. Ease off the chili powder for kids."
+    ]
+  },
+  "source": { "site": "Fresh Off The Grid", "url": "https://www.freshoffthegrid.com/red-lentil-chili/", "copied": "2026-12-20" }
+}

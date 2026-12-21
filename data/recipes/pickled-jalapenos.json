@@ -1,0 +1,34 @@
+{
+  "id": "pickled-jalapenos",
+  "title": "Fermented Pickled Jalapeños",
+  "summary": "Sliced jalapeños and garlic fermented in salt brine. No vinegar, and they're easier than you'd think.",
+  "tags": ["fermenting", "preserving", "condiment"],
+  "makes": "1 quart",
+  "time": { "prep": 15 },
+  "ingredients": [
+    { "items": [
+      "2 tablespoons sea salt (fine, not kosher or flakes)",
+      "4 cups room temperature water",
+      "4 cloves garlic (cut in half)",
+      "about 1/2 pound jalapeños (sliced, enough to fill a quart jar)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Stir the salt into the water and let it dissolve.",
+      "Put the garlic in a wide-mouth quart jar, then pack in the jalapeño slices, leaving about 2 inches at the top.",
+      "Pour in brine to cover the peppers by about an inch.",
+      "Hold the slices under the brine with a glass weight and fit a fermenting lid.",
+      "Taste at 5 days. For more sour, give them another 1 to 2 days.",
+      "Swap the fermenting lid for a regular one and refrigerate."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Fermented foods keep 6 months to a year in the fridge.",
+      "A bigger batch doesn't need more days: taste at day 5 and decide."
+    ],
+    "readers": []
+  },
+  "source": { "site": "An Oregon Cottage", "url": "https://anoregoncottage.com/fermented-pickled-jalapenos/", "copied": "2026-12-20" }
+}

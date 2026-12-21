@@ -1,0 +1,54 @@
+{
+  "id": "butternut-squash-chicken-curry",
+  "title": "Butternut Squash Chicken Curry",
+  "summary": "One-pot coconut curry with chicken, butternut squash, carrots, chickpeas and spinach, over basmati rice.",
+  "tags": ["chicken", "curry", "dinner", "butternut squash", "slow cooker"],
+  "serves": 6,
+  "time": { "prep": 20, "cook": 20, "total": 40 },
+  "ingredients": [
+    { "section": "Curry", "items": [
+      "2 tbsp olive oil, divided",
+      "2 chicken breasts, diced",
+      "1 small butternut squash, chopped",
+      "2 large carrots, chopped",
+      "2 cloves garlic minced",
+      "1 tbsp ginger, minced",
+      "1 cup chicken or vegetable stock",
+      "1 (400mL) can full fat coconut milk",
+      "1 tbsp curry powder",
+      "1 tbsp turmeric",
+      "1 tsp salt",
+      "1 can chickpeas, drained",
+      "1 red pepper, chopped",
+      "2 cups spinach, chopped",
+      "1/3 cup cilantro, chopped"
+    ] },
+    { "section": "Rice", "items": ["1 cups basmati rice", "1 1/4 cup water", "1 tsp butter", "1 pinch salt"] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat 1 tablespoon of the oil in a large, deep pot over medium-high. Brown the chicken, 5 to 6 minutes, then lift it out.",
+      "Add the rest of the oil with the squash, carrots, garlic and ginger, and cook 4 to 5 minutes, until they start to soften.",
+      "Meanwhile, cook the rice with the water, butter and salt, on the stove or in a rice cooker.",
+      "Add the stock, coconut milk, curry powder, turmeric and salt to the pot. Bring to a boil, then simmer 15 minutes.",
+      "Return the chicken with the chickpeas and red pepper and cook 5 minutes more.",
+      "Off the heat, stir in the spinach. Serve in bowls with the rice, topped with cilantro."
+    ] },
+    { "section": "In a slow cooker", "items": [
+      "Put in everything except the spinach, cilantro and rice and cook on low for 8 hours. Stir in the spinach just before serving with the rice and cilantro."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Vegetarian: leave out the chicken and use vegetable stock. Low-carb: skip the rice.",
+      "No curry powder? Blend cumin, coriander, turmeric and ginger.",
+      "Keeps 5 days in the fridge, or 3 months frozen; reheat from frozen 6 to 7 minutes in the microwave, stirring halfway."
+    ],
+    "readers": [
+      "Readers call it simple and a family favorite for curry night; it makes plenty.",
+      "Slow cooker works on high for 4 hours as well as low for 8. Chicken thighs work in place of breasts.",
+      "For more spice, add red pepper or chili flakes. One reader swapped the curry powder for cardamom, coriander and fresh ginger."
+    ]
+  },
+  "source": { "site": "The Girl on Bloor", "url": "https://thegirlonbloor.com/one-pot-butternut-squash-chicken-curry/", "copied": "2026-12-20" }
+}

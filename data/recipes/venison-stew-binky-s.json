@@ -1,0 +1,87 @@
+{
+  "id": "venison-stew-binky-s",
+  "title": "Two-Day Venison Stew",
+  "summary": "Venison braised in red wine one day, then finished with squash, root vegetables, mushrooms and peas the next. Slow cooker or stove top.",
+  "tags": [
+    "venison",
+    "wild game",
+    "stew",
+    "slow cooker",
+    "make ahead",
+    "dinner"
+  ],
+  "serves": 6,
+  "time": {
+    "prep": 20,
+    "cook": 480,
+    "total": 500
+  },
+  "ingredients": [
+    {
+      "section": "Day one",
+      "items": [
+        "1 1/2 lbs Venison, cut into cubes",
+        "drizzle olive oil to coat pan.",
+        "1 onion, diced",
+        "1 large carrot, diced",
+        "1 stalk Celery",
+        "1/2 cup red wine",
+        "water to cover",
+        "salt and pepper, to taste. You can adjust later."
+      ]
+    },
+    {
+      "section": "Day two",
+      "items": [
+        "1 cup butternut squash, cut in cubes",
+        "1 1/2 cup potato, cut in cubes (4 small)",
+        "1 cup carrots, cut in chunks (2 medium)",
+        "1/2 cup celery, cut in larger chunks",
+        "1 tablespoon fresh parsley, minced",
+        "1 teaspoon fresh thyme, minced",
+        "1/2 teaspoon fresh sage, minced",
+        "5 small mushrooms, sliced vertically",
+        "1/2 cup frozen pearl onions",
+        "3/4 cup Frozen Peas",
+        "3 tablespoon cornstarch"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "section": "Day one",
+      "items": [
+        "Trim the venison well, then cut it into cubes.",
+        "Heat oil in a heavy pan (a Dutch oven if cooking on the stove) over high heat. Brown the venison on all sides a few pieces at a time so the pan stays hot, and set it aside.",
+        "Lower the heat to medium-low, add a little more oil, and cook the onion, carrot and celery, scraping up the browned bits.",
+        "Add the wine and keep scraping for a few minutes. Put the meat back (or move everything, browned bits included, into the slow cooker) and cover with stock or water.",
+        "Cook on low 4 to 6 hours. Cool and refrigerate overnight, or up to 3 days."
+      ]
+    },
+    {
+      "section": "Day two",
+      "items": [
+        "Add the squash, potatoes, carrots, celery and herbs and cook about 3 hours.",
+        "Add the mushrooms. Whisk the cornstarch into a little warm water until smooth, stir it in, and cook about 1 hour.",
+        "Add the pearl onions and peas and heat through, about 30 minutes. Adjust the seasoning and serve."
+      ]
+    }
+  ],
+  "notes": {
+    "author": [
+      "The recipe card leaves out the stock: the author adds venison stock and water to cover after the wine.",
+      "The times are minimums, not rules: fit them around your day.",
+      "Quantities and vegetables are flexible. Green beans, peppers, corn, pumpkin or other squash all work.",
+      "It can all be done in one 8-hour day, but it's much better on day two.",
+      "No venison stock? Use vegetable or beef stock."
+    ],
+    "readers": [
+      "One reader marinates the cubed venison in red wine for a day before searing, and loads it with extra vegetables like cauliflower, green beans and acorn squash."
+    ]
+  },
+  "source": {
+    "site": "Binky's Culinary Carnival",
+    "url": "https://www.binkysculinarycarnival.com/venison-stew/",
+    "copied": "2026-12-20"
+  }
+}

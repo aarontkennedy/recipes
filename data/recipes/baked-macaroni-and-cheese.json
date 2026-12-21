@@ -1,0 +1,41 @@
+{
+  "id": "baked-macaroni-and-cheese",
+  "title": "Baked Macaroni and Cheese",
+  "summary": "Classic baked mac and cheese with a simple cheese sauce: a family-size pan, not a crowd-size one.",
+  "tags": ["pasta", "side", "dinner", "vegetarian"],
+  "serves": 6,
+  "time": { "prep": 15, "cook": 40, "total": 55 },
+  "ingredients": [
+    { "items": [
+      "1 1/2 cups dry elbow macaroni (shells or cavatappi)",
+      "3 tablespoons butter or margarine",
+      "3 tablespoons all purpose flour",
+      "2 cups milk (not skim)",
+      "1/2 teaspoon each salt and pepper",
+      "2 cups shredded cheese (I like 1 cup each of sharp cheddar and Swiss)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Heat the oven to 350°F. Bring a pot of well-salted water to a boil and cook the pasta.",
+      "Meanwhile, melt the butter in a pan big enough to hold the pasta later. Stir in the flour over medium heat for 1 to 2 minutes, until lightly browned.",
+      "Whisk in the milk until smooth, then the salt and pepper. Cook over medium-high about 6 minutes, until it thickens and bubbles.",
+      "Whisk in the cheese until smooth, then turn off the heat.",
+      "Drain the pasta while it's still a little firm and stir it into the sauce.",
+      "Spread in a greased 2-quart dish or 8×8-inch pan and bake 20 to 25 minutes, until browned and bubbly. For extra-creamy, skip the baking and just brown the top under the broiler, watching it closely."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "Baking time depends on the dish: a shallow pan or cast iron skillet takes about 25 minutes, a deep 2-quart casserole up to 40.",
+      "Make ahead: mix the pasta and sauce, cool, cover and refrigerate for up to two days. Bake until hot in the middle and bubbling at the edges."
+    ],
+    "readers": [
+      "A favorite of many families, picky eaters included, and often the go-to for potlucks. It doubles and triples well.",
+      "Shred the cheese yourself: it melts and tastes better. Popular mixes are white cheddar with Havarti, smoked Gouda with extra-sharp cheddar, and Gruyère.",
+      "Favorite extras: bacon, a cup of Parmesan, sour cream and garlic, and buttered panko or breadcrumbs on top for crunch.",
+      "Gluten-free pasta works fine."
+    ]
+  },
+  "source": { "site": "Feast and Farm", "author": "Rachel", "url": "https://feastandfarm.com/baked-macaroni-cheese/", "copied": "2026-12-20" }
+}

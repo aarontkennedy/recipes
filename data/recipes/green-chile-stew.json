@@ -1,0 +1,50 @@
+{
+  "id": "green-chile-stew",
+  "title": "Green Chile Stew",
+  "summary": "New Mexican pork and potato stew with plenty of green chile. On the stove or in the slow cooker, and it doubles well.",
+  "tags": ["stew", "pork", "mexican", "dinner", "slow cooker"],
+  "serves": 4,
+  "time": { "prep": 15, "cook": 60, "total": 75 },
+  "ingredients": [
+    { "items": [
+      "1-2 pounds pork stew meat or pork shoulder (chopped into ½” pieces)",
+      "¼ cup all-purpose flour (or cornstarch)",
+      "½ teaspoon kosher salt",
+      "½ teaspoon freshly ground black pepper",
+      "½ teaspoon garlic powder",
+      "1 tablespoon olive oil",
+      "½ yellow onion (chopped into ½” pieces)",
+      "3 large cloves garlic (minced)",
+      "7 ounces chopped green chile (about ¾ cup worth, frozen works fine)",
+      "28 ounces green chile enchilada sauce (about 3½ cups worth)",
+      "3 cups chicken stock (or water, plus 1 tablespoon chicken base)",
+      "½ teaspoon kosher salt (adjust to taste)",
+      "4 cups diced potatoes (about 2 large potatoes)"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      "Shake the pork in a large zip-top bag with the flour, pepper and garlic powder until coated.",
+      "Warm the oil in a large pot over medium heat and cook the onion and fresh garlic 2 to 3 minutes, until translucent.",
+      "Add the pork and brown it, about 5 minutes.",
+      "Add the chile, enchilada sauce, stock and the second ½ teaspoon of salt. Bring to a boil, then cover and simmer on low for 45 minutes.",
+      "Add the potatoes, bring back to a boil, then simmer about 15 minutes until they're tender."
+    ] },
+    { "section": "Slow cooker", "items": [
+      "Put everything in the slow cooker, cover, and cook on high about 6 hours, until the pork and potatoes are tender. No need to brown the pork first."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "One batch is about 8 cups, so four servings of roughly 2 cups.",
+      "Use New Mexico Hatch green chile if you can find it.",
+      "Beef works too, though the author prefers pork."
+    ],
+    "readers": [
+      "Leftover cooked pork works: add it with the potatoes, or a couple of hours before the end in the slow cooker, so it doesn't overcook.",
+      "Popular additions: a teaspoon of cumin, fennel seed, cilantro, or a can of pinto beans.",
+      "Several New Mexicans say it tastes like the stew they grew up on, and that the chile itself matters most: order it from New Mexico if you can't buy it locally."
+    ]
+  },
+  "source": { "site": "Barefeet in the Kitchen", "url": "https://barefeetinthekitchen.com/best-green-chile-stew-recipe/", "copied": "2026-12-20" }
+}
