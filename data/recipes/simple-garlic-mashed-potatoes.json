@@ -16,16 +16,18 @@
   ],
   "steps": [
     { "items": [
-      "Put the potatoes and garlic in a large pot of cold water. Bring to a boil, then boil over medium 10 to 12 minutes, until a fork slides in easily.",
+      { "text": "Put the potatoes and garlic in a large pot of cold water. Bring to a boil, then boil over medium 10 to 12 minutes, until a fork slides in easily.", "uses": [0, 1] },
       "Drain carefully so you keep the garlic, and put everything back in the warm pot.",
       "Mash, crushing the garlic in too (or squeeze it through a press). Don't overwork them: overworked potatoes turn tough, and a few lumps are fine.",
-      "Stir in butter to taste (the author uses 2 to 3 tablespoons), salt and pepper.",
-      "Beat in hot milk a little at a time until as creamy as you like, usually ¼ to ½ cup.",
+      { "text": "Stir in butter to taste (the author uses 2 to 3 tablespoons), salt and pepper.", "uses": [2, 4] },
+      { "text": "Beat in hot milk a little at a time until as creamy as you like, usually ¼ to ½ cup.", "uses": [3] },
       "Cover with foil to keep hot for 10 to 15 minutes. Serve with a pat of butter on top."
     ] }
   ],
   "notes": {
-    "author": ["For a dairy-free version, use some of the cooking water in place of the milk and margarine for the butter."],
+    "author": [
+      "For a dairy-free version, use some of the cooking water in place of the milk and margarine for the butter."
+    ],
     "readers": [
       "After draining, let the potatoes sit a minute in the warm pot so extra moisture steams off.",
       "The garlic is subtle; add more cloves if you like it stronger.",

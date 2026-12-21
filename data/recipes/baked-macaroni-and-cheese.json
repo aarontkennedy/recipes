@@ -17,10 +17,10 @@
   ],
   "steps": [
     { "items": [
-      "Heat the oven to 350°F. Bring a pot of well-salted water to a boil and cook the pasta.",
-      "Meanwhile, melt the butter in a pan big enough to hold the pasta later. Stir in the flour over medium heat for 1 to 2 minutes, until lightly browned.",
-      "Whisk in the milk until smooth, then the salt and pepper. Cook over medium-high about 6 minutes, until it thickens and bubbles.",
-      "Whisk in the cheese until smooth, then turn off the heat.",
+      { "text": "Heat the oven to 350°F. Bring a pot of well-salted water to a boil and cook the pasta.", "uses": [0] },
+      { "text": "Meanwhile, melt the butter in a pan big enough to hold the pasta later. Stir in the flour over medium heat for 1 to 2 minutes, until lightly browned.", "uses": [1, 2] },
+      { "text": "Whisk in the milk until smooth, then the salt and pepper. Cook over medium-high about 6 minutes, until it thickens and bubbles.", "uses": [3, 4] },
+      { "text": "Whisk in the cheese until smooth, then turn off the heat.", "uses": [5] },
       "Drain the pasta while it's still a little firm and stir it into the sauce.",
       "Spread in a greased 2-quart dish or 8×8-inch pan and bake 20 to 25 minutes, until browned and bubbly. For extra-creamy, skip the baking and just brown the top under the broiler, watching it closely."
     ] }

@@ -15,12 +15,15 @@
   ],
   "steps": [
     { "items": [
-      "Mix the flour and salt in a large bowl, then stir in the water and oil.",
+      { "text": "Mix the flour and salt in a large bowl, then stir in the water and oil.", "uses": [0, 1, 2, 3] },
       "Tip the shaggy dough onto a floured counter and knead 10 to 12 times until smooth, adding a little flour or water if needed. Let it rest 10 minutes.",
       "Divide into 8 pieces and roll each into a 7-inch circle on a lightly floured surface. Roll them thin, but not so thin that holes appear.",
       "Cook one at a time in a greased, hot cast-iron or other heavy skillet over medium heat, about 1 minute a side, until lightly browned. Serve warm."
     ] }
   ],
-  "notes": { "author": [], "readers": [] },
+  "notes": {
+    "author": [],
+    "readers": []
+  },
   "source": { "site": "Taste of Home", "author": "Rosemary Siefert", "url": "https://www.tasteofhome.com/recipes/homemade-tortillas/", "copied": "2026-12-20" }
 }

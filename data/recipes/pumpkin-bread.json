@@ -24,9 +24,9 @@
   "steps": [
     { "items": [
       "Heat the oven to 325°F with a rack in the middle. Butter and flour two 8×4-inch loaf pans, or use baking spray with flour.",
-      "Whisk the flour, salt, baking soda, baking powder, cloves, cinnamon and nutmeg together in a bowl.",
-      "With a mixer, beat the butter and sugar just until combined. Beat in the eggs one at a time, then keep beating a few minutes until light and fluffy.",
-      "Beat in the pumpkin. It may look curdled; that's fine.",
+      { "text": "Whisk the flour, salt, baking soda, baking powder, cloves, cinnamon and nutmeg together in a bowl.", "uses": [0, 1, 2, 3, 4, 5, 6] },
+      { "text": "With a mixer, beat the butter and sugar just until combined. Beat in the eggs one at a time, then keep beating a few minutes until light and fluffy.", "uses": [7, 8, 9] },
+      { "text": "Beat in the pumpkin. It may look curdled; that's fine.", "uses": [10] },
       "On low speed, mix in the flour mixture just until combined.",
       "Divide between the pans and bake 65 to 75 minutes, until a tester in the middle comes out clean.",
       "Cool 10 minutes in the pans, then turn out onto a rack to cool completely."

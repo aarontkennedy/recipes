@@ -22,11 +22,11 @@
   "steps": [
     { "items": [
       "Heat the oven to 400°F.",
-      "Stir the warm water, oil, sugar and yeast together in a large bowl and leave about 8 minutes, until the yeast is bubbly. Stir in the egg, butter and salt.",
-      "Add the flour a cup at a time, by hand or with a stand mixer, until the dough is soft but not sticky. Knead 10 minutes by hand or 5 in the mixer.",
+      { "text": "Stir the warm water, oil, sugar and yeast together in a large bowl and leave about 8 minutes, until the yeast is bubbly. Stir in the egg, butter and salt.", "uses": [0, 1, 2, 3, 4, 5, 6] },
+      { "text": "Add the flour a cup at a time, by hand or with a stand mixer, until the dough is soft but not sticky. Knead 10 minutes by hand or 5 in the mixer.", "uses": [7] },
       "Cut the dough into 18 equal pieces, roll them into balls and set them in a greased pan. Cover with parchment and a towel.",
       "Let them rise 10 minutes somewhere warm, or up to 30 minutes more if you have time.",
-      "Brush the tops with the milk and bake on the middle rack 10 to 12 minutes, just until browned."
+      { "text": "Brush the tops with the milk and bake on the middle rack 10 to 12 minutes, just until browned.", "uses": [8] }
     ] }
   ],
   "notes": {

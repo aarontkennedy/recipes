@@ -23,14 +23,16 @@
   ],
   "steps": [
     { "items": [
-      "Heat the oven to 425°F and have the pie crust ready, homemade or bought.",
-      "Sprinkle a little of the filling sugar over the bottom of the crust. Mix the rest with the 3 tablespoons of flour, then stir in the currants and water and pour it all into the crust.",
-      "For the topping, mix the flour, sugar and nuts. Cut in the butter and oil with two knives until crumbly, and scatter it over the filling. (Or cover with a second crust with a few slits cut in it.)",
+      { "text": "Heat the oven to 425°F and have the pie crust ready, homemade or bought.", "uses": [0] },
+      { "text": "Sprinkle a little of the filling sugar over the bottom of the crust. Mix the rest with the filling's flour, then stir in the currants and water and pour it all into the crust.", "uses": [1, 2, 3, 4] },
+      { "text": "For the topping, mix the flour, sugar and nuts. Cut in the butter and oil with two knives until crumbly, and scatter it over the filling. (Or cover with a second crust with a few slits cut in it.)", "uses": [5, 6, 7, 8, 9] },
       "Bake 10 minutes at 425°F, then lower to 350°F and bake 25 to 30 minutes more."
     ] }
   ],
   "notes": {
-    "author": ["The same pie works with wineberries."],
+    "author": [
+      "The same pie works with wineberries."
+    ],
     "readers": []
   },
   "source": { "site": "Life From Scratch", "author": "Maria", "url": "https://lifefromscratch.com/2017/07/currant-pie/", "copied": "2026-12-20" }

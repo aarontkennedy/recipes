@@ -1,8 +1,9 @@
-// What you're cooking, saved on this device: for each recipe, the servings you chose and the
+// What you're cooking, saved on this device: for each recipe, how much you're making and the
 // ingredients and steps you've ticked off, kept until you tap Start over.
 
 export interface Cooking {
-  serves?: number;
+  /** How many times the recipe: ½, 2, 3 or 4. Left out for the original amount. */
+  scale?: number;
   /** Ingredients ticked off, as "group.item". */
   got: string[];
   /** Steps done, as "group.item". */
@@ -27,7 +28,7 @@ export const cookingOf = (id: string): Cooking => ({ got: [], done: [], ...(all(
 
 export function saveCooking(id: string, c: Cooking | null): void {
   const data = { ...all() };
-  if (c && (c.got.length || c.done.length || c.serves !== undefined)) data[id] = c;
+  if (c && (c.got.length || c.done.length || c.scale !== undefined)) data[id] = c;
   else delete data[id];
   memory = data;
   try {

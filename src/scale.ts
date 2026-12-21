@@ -4,13 +4,15 @@
 const VULGAR: Record<string, number> = { '½': 1 / 2, '⅓': 1 / 3, '⅔': 2 / 3, '¼': 1 / 4, '¾': 3 / 4, '⅛': 1 / 8, '⅜': 3 / 8, '⅝': 5 / 8, '⅞': 7 / 8, '⅙': 1 / 6, '⅚': 5 / 6 };
 const V = Object.keys(VULGAR).join('');
 
-/** One amount: "1", "1.5", "1/2", "1 1/2", "1½" or "½". */
-const AMOUNT = `(?:\\d+(?:\\.\\d+)?\\s*[${V}]|\\d+\\s+\\d+/\\d+|\\d+/\\d+|\\d+(?:\\.\\d+)?|[${V}])`;
+/** One amount: "1", "1.5", "1/2", "1 1/2", "1-1/2" or "1 and 1/2" (as some sites write it), "1½" or "½". */
+const AMOUNT = `(?:\\d+\\s+and\\s+(?:\\d+/\\d+|[${V}])|\\d+(?:\\.\\d+)?\\s*[${V}]|\\d+(?:\\s+|-)\\d+/\\d+|\\d+/\\d+|\\d+(?:\\.\\d+)?|[${V}])`;
 const LEAD = new RegExp(`^(${AMOUNT})(?:(\\s*(?:-|–|to)\\s*)(${AMOUNT}))?(?=\\s|$|[a-zA-Z(])`);
 
 export function parseAmount(s: string): number {
   const t = s.trim();
-  const mixed = /^(\d+)\s+(\d+)\/(\d+)$/.exec(t);
+  const and = new RegExp(`^(\\d+)\\s+and\\s+(.+)$`).exec(t);
+  if (and) return Number(and[1]) + parseAmount(and[2]);
+  const mixed = /^(\d+)(?:\s+|-)(\d+)\/(\d+)$/.exec(t);
   if (mixed) return Number(mixed[1]) + Number(mixed[2]) / Number(mixed[3]);
   const frac = /^(\d+)\/(\d+)$/.exec(t);
   if (frac) return Number(frac[1]) / Number(frac[2]);
@@ -43,12 +45,36 @@ export function formatAmount(n: number): string {
   return w ? `${w}${sign}` : sign;
 }
 
-/** An ingredient with its leading amount (or range of amounts) multiplied. Lines without one are kept. */
+/** "about " or "Optional: " before the amount. */
+const PREFIX = /^(?:about\s+|optional:\s*)/i;
+
+/** An amount (or range) inside brackets: at the start, or after "about", "or" or "to". Not "2 x 14 ounce". */
+const INNER = new RegExp(`(^|\\babout\\s+|\\bor\\s+|\\bto\\s+)(${AMOUNT})(?:(\\s*(?:-|–|to)\\s*)(${AMOUNT}))?(?=\\s|$|[a-zA-Z])(?!\\s*x\\b)`, 'gi');
+
+/**
+ * Brackets giving the size of each one, which stays the same when there are more: "1 (8 ounce)
+ * package", "1 can (10 3/4 oz)", "1 medium-sized (5 oz.) potato".
+ */
+const EACH = /^\s*(?:(?:extra[- ])?(?:small|medium|large)(?:-sized)?\s*)?$|\b(?:cans?|packages?|jars?|bags?|box(?:es)?|bottles?|containers?)\s*$/i;
+
+const times = (amount: string, factor: number) => formatAmount(parseAmount(amount) * factor);
+
+/**
+ * An ingredient with its amounts multiplied: the one at the start (or a range), and amounts in
+ * brackets like "(about 2 stalks)", "(15 ml)" or "(or 1/2 teaspoon dried)". Sizes of each one,
+ * rates ("per serving") and lines without an amount are kept.
+ */
 export function scaleLine(line: string, factor: number): string {
   if (factor === 1) return line;
-  const m = LEAD.exec(line);
+  const prefix = PREFIX.exec(line)?.[0] ?? '';
+  const rest = line.slice(prefix.length);
+  const m = LEAD.exec(rest);
   if (!m) return line;
-  const a = formatAmount(parseAmount(m[1]) * factor);
-  const b = m[3] ? `${m[2]}${formatAmount(parseAmount(m[3]) * factor)}` : '';
-  return a + b + line.slice(m[0].length);
+  const lead = times(m[1], factor) + (m[3] ? `${m[2]}${times(m[3], factor)}` : '');
+  const after = rest.slice(m[0].length).replace(/\(([^()]*)\)/g, (whole, inner: string, at: number, all: string) =>
+    EACH.test(all.slice(0, at)) || /\bper\b/i.test(inner)
+      ? whole
+      : `(${inner.replace(INNER, (_x, pre: string, a: string, dash?: string, b?: string) => pre + times(a, factor) + (b ? dash + times(b, factor) : ''))})`,
+  );
+  return prefix + lead + after;
 }

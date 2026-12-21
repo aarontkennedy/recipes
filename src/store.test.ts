@@ -7,17 +7,17 @@ describe('what you’re cooking', () => {
     expect(underWay()).toEqual([]);
   });
 
-  it('keeps ticks and servings for each recipe', () => {
-    saveCooking('soup', { got: ['0.1'], done: [], serves: 4 });
+  it('keeps ticks and how much you’re making for each recipe', () => {
+    saveCooking('soup', { got: ['0.1'], done: [], scale: 2 });
     saveCooking('stew', { got: [], done: ['0.0'] });
-    expect(cookingOf('soup')).toEqual({ got: ['0.1'], done: [], serves: 4 });
+    expect(cookingOf('soup')).toEqual({ got: ['0.1'], done: [], scale: 2 });
     expect(underWay()).toEqual(['soup', 'stew']);
     expect(JSON.parse(localStorage.getItem('recipes:cooking')!).stew.done).toEqual(['0.0']);
   });
 
-  it('remembers servings alone but doesn’t count them as under way', () => {
-    saveCooking('soup', { got: [], done: [], serves: 2 });
-    expect(cookingOf('soup').serves).toBe(2);
+  it('remembers the amount alone but doesn’t count them as under way', () => {
+    saveCooking('soup', { got: [], done: [], scale: 3 });
+    expect(cookingOf('soup').scale).toBe(3);
     expect(underWay()).toEqual([]);
   });
 

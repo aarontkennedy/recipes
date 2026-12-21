@@ -16,14 +16,16 @@
   ],
   "steps": [
     { "items": [
-      "Whisk the egg, vanilla and cinnamon in a shallow dish, then stir in the milk.",
-      "Dip each slice of bread, turning to coat both sides.",
+      { "text": "Whisk the egg, vanilla and cinnamon in a shallow dish, then stir in the milk.", "uses": [0, 1, 2, 3] },
+      { "text": "Dip each slice of bread, turning to coat both sides.", "uses": [4] },
       "Cook on a lightly greased nonstick griddle or skillet over medium heat until browned on both sides and cooked through.",
       "Serve with butter, powdered sugar, fresh fruit or syrup."
     ] }
   ],
   "notes": {
-    "author": ["Any hearty bread works: sourdough, challah and brioche are all good."],
+    "author": [
+      "Any hearty bread works: sourdough, challah and brioche are all good."
+    ],
     "readers": []
   },
   "source": { "site": "McCormick", "url": "https://www.mccormick.com/recipes/breakfast-brunch/quick-and-easy-french-toast", "copied": "2026-12-20" }

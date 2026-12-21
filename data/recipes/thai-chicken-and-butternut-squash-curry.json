@@ -25,12 +25,12 @@
   ],
   "steps": [
     { "items": [
-      "Toss the squash with the chili powder, curry powder and turmeric.",
-      "Heat a good drizzle of oil in a very large pan. Cook the garlic and ginger a couple of minutes, then add the chicken for about 2 minutes, until white.",
-      "Push the chicken aside and stir the coconut milk, peanut butter, curry paste and honey together in the pan. Add the tomatoes and the spiced squash.",
+      { "text": "Toss the squash with the chili powder, curry powder and turmeric.", "uses": [0, 1, 2, 3] },
+      { "text": "Heat a good drizzle of oil in a very large pan. Cook the garlic and ginger a couple of minutes, then add the chicken for about 2 minutes, until white.", "uses": [4, 5, 6] },
+      { "text": "Push the chicken aside and stir the coconut milk, peanut butter, curry paste and honey together in the pan. Add the tomatoes and the spiced squash.", "uses": [7, 8, 9, 10, 11] },
       "Simmer about 30 minutes, lid on for the first half and off for the second, until the chicken is cooked and the squash is tender.",
       "Mash about half the squash into the sauce to thicken it.",
-      "Serve over rice with cilantro and peanuts, and yogurt and poppadoms on the side if you like."
+      { "text": "Serve over rice with cilantro and peanuts, and yogurt and poppadoms on the side if you like.", "uses": [13, 12] }
     ] },
     { "section": "Slow cooker or pressure cooker", "items": [
       "Use 1 can of tomatoes plus 1 tablespoon tomato paste. Cook 6 to 8 hours on low, or 7 minutes at high pressure with a quick release. Mash in the squash before serving."

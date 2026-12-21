@@ -20,7 +20,7 @@ describe('readable text', () => {
 describe('tap targets', () => {
   it('makes everything you tap at least a thumb high', () => {
     expect(css).toMatch(/--tap: 44px/);
-    for (const s of ['.btn', '.chip', '.back', '.stepper button', '.segmented button', '.check,\n.step']) {
+    for (const s of ['.btn', '.chip', '.back', '.segmented button', '.check,\n.step']) {
       expect(rule(s)).toContain('min-height: var(--tap)');
     }
     expect(rule('.top-icon')).toContain('height: var(--tap)');

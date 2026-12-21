@@ -1,6 +1,6 @@
 {
   "id": "red-lentil-chili-backpacking",
-  "title": "Red Lentil Chili (Backpacking)",
+  "title": "Red Lentil Chili",
   "summary": "A hearty vegetarian chili, dried at home and cooked up on the trail with water and a little oil.",
   "tags": ["backpacking", "dehydrating", "vegetarian", "chili", "beans"],
   "serves": 4,
@@ -29,19 +29,21 @@
   ],
   "steps": [
     { "section": "At home", "items": [
-      "Heat the oil in a large pot over medium. Cook the onion, pepper and first teaspoon of salt until starting to soften. Add the zucchini and cook until soft and golden in spots. Add the garlic, cumin and chili powder for about 30 seconds.",
-      "Stir in the tomatoes, beans, tomato paste and 2 cups broth. Bring to a simmer and add the lentils.",
-      "Simmer about 20 minutes, stirring now and then and adding water if needed, until the lentils are tender. Stir in the sugar and season to taste.",
+      { "text": "Heat the oil in a large pot over medium. Cook the onion, pepper and first teaspoon of salt until starting to soften. Add the zucchini and cook until soft and golden in spots. Add the garlic, cumin and chili powder for about 30 seconds.", "uses": [0, 1, 2, 3, 4, 5, 6, 7] },
+      { "text": "Stir in the tomatoes, beans, tomato paste and broth. Bring to a simmer and add the lentils.", "uses": [8, 9, 10, 11, 12] },
+      { "text": "Simmer about 20 minutes, stirring now and then and adding water if needed, until the lentils are tender. Stir in the sugar and season to taste.", "uses": [13, 14] },
       "Spread thin and even on dehydrator trays lined with solid fruit-leather sheets. Dry at 135°F for 8 to 12 hours, until dry and crumbly.",
       "Bag it up and keep somewhere cool and dark, or in the freezer for longer."
     ] },
     { "section": "In camp", "items": [
-      "Put the chili in a pot with about 1 cup of water per serving (enough to nearly cover) and 1 tablespoon oil per serving.",
+      { "text": "Put the chili in a pot with about 1 cup of water per serving (enough to nearly cover) and 1 tablespoon oil per serving.", "uses": [15] },
       "Bring to a boil, then simmer about 10 minutes, stirring often, until the beans and lentils are tender."
     ] }
   ],
   "notes": {
-    "author": ["Let it soak a while before you light the stove: it cooks faster and saves fuel."],
+    "author": [
+      "Let it soak a while before you light the stove: it cooks faster and saves fuel."
+    ],
     "readers": [
       "Overcook or lightly mash the beans before drying so their skins split; they rehydrate much better on the trail.",
       "It also rehydrates with just boiling water poured over, covered for about 10 minutes.",

@@ -16,11 +16,11 @@
   ],
   "steps": [
     { "items": [
-      "Wash the berries and mash them well.",
-      "Add 2 cups of the water and simmer 5 minutes.",
+      { "text": "Wash the berries and mash them well.", "uses": [0] },
+      { "text": "Add part of the water (the amount is below) and simmer 5 minutes.", "uses": ["2 cups water"] },
       "Strain through cheesecloth in a strainer into a large bowl, to get the juice.",
-      "In a saucepan, boil the sugar with the other 4 cups of water until it reaches 230°F.",
-      "Stir in the aronia juice and the lemon juice.",
+      { "text": "In a saucepan, boil the sugar with the rest of the water until it reaches 230°F.", "uses": [3, "4 cups water"] },
+      { "text": "Stir in the aronia juice and the lemon juice, and the zest (the original lists it but doesn’t say when to add it).", "uses": [4, 2] },
       "Ladle into sterilized canning jars, leaving ¼ inch of headspace, and put on the lids.",
       "Process in a boiling-water canner for 10 minutes."
     ] }

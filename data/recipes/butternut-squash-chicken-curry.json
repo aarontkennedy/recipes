@@ -23,16 +23,21 @@
       "2 cups spinach, chopped",
       "1/3 cup cilantro, chopped"
     ] },
-    { "section": "Rice", "items": ["1 cups basmati rice", "1 1/4 cup water", "1 tsp butter", "1 pinch salt"] }
+    { "section": "Rice", "items": [
+      "1 cups basmati rice",
+      "1 1/4 cup water",
+      "1 tsp butter",
+      "1 pinch salt"
+    ] }
   ],
   "steps": [
     { "items": [
-      "Heat 1 tablespoon of the oil in a large, deep pot over medium-high. Brown the chicken, 5 to 6 minutes, then lift it out.",
-      "Add the rest of the oil with the squash, carrots, garlic and ginger, and cook 4 to 5 minutes, until they start to soften.",
-      "Meanwhile, cook the rice with the water, butter and salt, on the stove or in a rice cooker.",
-      "Add the stock, coconut milk, curry powder, turmeric and salt to the pot. Bring to a boil, then simmer 15 minutes.",
-      "Return the chicken with the chickpeas and red pepper and cook 5 minutes more.",
-      "Off the heat, stir in the spinach. Serve in bowls with the rice, topped with cilantro."
+      { "text": "Heat half the oil in a large, deep pot over medium-high. Brown the chicken, 5 to 6 minutes, then lift it out.", "uses": ["1 tbsp olive oil", 1] },
+      { "text": "Add the rest of the oil with the squash, carrots, garlic and ginger, and cook 4 to 5 minutes, until they start to soften.", "uses": ["1 tbsp olive oil", 2, 3, 4, 5] },
+      { "text": "Meanwhile, cook the rice with the water, butter and salt, on the stove or in a rice cooker.", "uses": [15, 16, 17, 18] },
+      { "text": "Add the stock, coconut milk, curry powder, turmeric and salt to the pot. Bring to a boil, then simmer 15 minutes.", "uses": [6, 7, 8, 9, 10] },
+      { "text": "Return the chicken with the chickpeas and red pepper and cook 5 minutes more.", "uses": [11, 12] },
+      { "text": "Off the heat, stir in the spinach. Serve in bowls with the rice, topped with cilantro.", "uses": [13, 14] }
     ] },
     { "section": "In a slow cooker", "items": [
       "Put in everything except the spinach, cilantro and rice and cook on low for 8 hours. Stir in the spinach just before serving with the rice and cilantro."

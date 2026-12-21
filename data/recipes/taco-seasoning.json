@@ -1,6 +1,6 @@
 {
   "id": "taco-seasoning",
-  "title": "Easy Taco Seasoning (I Wash You Dry)",
+  "title": "Easy Taco Seasoning",
   "summary": "A two-minute pantry spice mix for a pound of taco meat, with the author's quick taco meat method.",
   "tags": ["seasoning", "mexican", "quick", "make ahead"],
   "makes": "about 2½ tablespoons",
@@ -25,11 +25,11 @@
   ],
   "steps": [
     { "items": [
-      "Mix all the spices and keep in an airtight container somewhere cool and dry, up to 3 months."
+      { "text": "Mix all the spices and keep in an airtight container somewhere cool and dry, up to 3 months.", "uses": [0, 1, 2, 3, 4, 5, 6, 7, 8] }
     ] },
     { "section": "Taco meat", "items": [
-      "Brown the beef with the onion until crumbled and no longer pink. Drain off the fat.",
-      "Stir in the whole batch of seasoning and the tomato sauce and cook until slightly thickened."
+      { "text": "Brown the beef with the onion until crumbled and no longer pink. Drain off the fat.", "uses": [9, 10] },
+      { "text": "Stir in the whole batch of seasoning and the tomato sauce and cook until slightly thickened.", "uses": [11] }
     ] }
   ],
   "notes": {

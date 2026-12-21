@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { RecipePage } from './recipePage';
-import { recipeById, type Recipe } from './recipes';
+import { allIngredients, recipeById, type Recipe } from './recipes';
 import { cookingOf, saveCooking } from './store';
 
 const stew = recipeById('green-chile-stew')!;
@@ -45,7 +45,7 @@ describe('a recipe page', () => {
     const credit = root.querySelector('.credit a') as HTMLAnchorElement;
     expect(credit.textContent).toBe('Barefeet in the Kitchen');
     expect(credit.href).toBe(stew.source.url);
-    expect(root.querySelector('.facts')!.textContent).toBe('Prep 15 minCook 1 hrTotal 1 hr 15 min');
+    expect(root.querySelector('.facts')!.textContent).toBe('Prep 15 minCook 1 hrTotal 1 hr 15 minServes 4');
     expect(root.querySelectorAll('[data-got]')).toHaveLength(13);
     expect(root.querySelectorAll('[data-done]')).toHaveLength(6);
     expect(root.querySelector('[data-done="1.0"]')!.closest('label')!.querySelector('.n')!.textContent).toBe('6');
@@ -98,36 +98,68 @@ describe('a recipe page', () => {
     expect(cookingOf(stew.id)).toEqual({ got: [], done: [] });
   });
 
-  it('scales the amounts with the servings, and remembers them', () => {
+  it('makes ½× to 4× the recipe, and remembers the choice', () => {
     const { root } = open();
-    const value = root.querySelector('[data-serves-value]')!;
+    const pick = (n: string) => root.querySelector<HTMLButtonElement>(`[data-scale="${n}"]`)!;
+    const serves = root.querySelector('[data-serves]')!;
     const hint = root.querySelector<HTMLElement>('[data-scaled]')!;
-    expect(value.textContent).toBe('4');
+    expect([...root.querySelectorAll('[data-scale]')].map((b) => b.textContent)).toEqual(['½×', '1×', '2×', '3×', '4×']);
+    expect(pick('1').getAttribute('aria-pressed')).toBe('true');
     expect(hint.hidden).toBe(true);
     expect(ingredients(root)[1]).toBe('¼ cup all-purpose flour (or cornstarch)');
 
-    for (let i = 0; i < 4; i++) root.querySelector<HTMLButtonElement>('[data-serves="1"]')!.click();
-    expect(value.textContent).toBe('8');
+    pick('2').click();
+    expect(pick('2').getAttribute('aria-pressed')).toBe('true');
+    expect(pick('1').getAttribute('aria-pressed')).toBe('false');
+    expect(serves.textContent).toBe('Serves 8');
     expect(hint.hidden).toBe(false);
     expect(ingredients(root)[0]).toBe('2-4 pounds pork stew meat or pork shoulder (chopped into ½” pieces)');
     expect(ingredients(root)[1]).toBe('½ cup all-purpose flour (or cornstarch)');
     expect(ingredients(root)[3]).toBe('1 teaspoon freshly ground black pepper');
-    expect(cookingOf(stew.id).serves).toBe(8);
+    expect(cookingOf(stew.id).scale).toBe(2);
     expect(root.querySelector<HTMLElement>('[data-reset]')!.hidden).toBe(false);
 
-    for (let i = 0; i < 10; i++) root.querySelector<HTMLButtonElement>('[data-serves="-1"]')!.click();
-    expect(value.textContent).toBe('1');
+    pick('3').click();
+    expect(serves.textContent).toBe('Serves 12');
+    expect(ingredients(root)[1]).toBe('¾ cup all-purpose flour (or cornstarch)');
 
-    for (let i = 0; i < 3; i++) root.querySelector<HTMLButtonElement>('[data-serves="1"]')!.click();
-    expect(value.textContent).toBe('4');
-    expect(cookingOf(stew.id).serves).toBeUndefined();
+    pick('0.5').click();
+    expect(serves.textContent).toBe('Serves 2');
+    expect(ingredients(root)[1]).toBe('⅛ cup all-purpose flour (or cornstarch)');
+
+    pick('1').click();
+    expect(serves.textContent).toBe('Serves 4');
+    expect(cookingOf(stew.id).scale).toBeUndefined();
+    expect(root.querySelector<HTMLElement>('[data-reset]')!.hidden).toBe(true);
   });
 
-  it('starts from servings saved earlier', () => {
-    saveCooking(stew.id, { got: [], done: [], serves: 2 });
+  it('starts from the amount chosen earlier', () => {
+    saveCooking(stew.id, { got: [], done: [], scale: 4 });
     const { root } = open();
-    expect(root.querySelector('[data-serves-value]')!.textContent).toBe('2');
-    expect(ingredients(root)[1]).toBe('⅛ cup all-purpose flour (or cornstarch)');
+    expect(root.querySelector('[data-scale="4"]')!.getAttribute('aria-pressed')).toBe('true');
+    expect(root.querySelector('[data-serves]')!.textContent).toBe('Serves 16');
+    expect(ingredients(root)[1]).toBe('1 cup all-purpose flour (or cornstarch)');
+  });
+
+  it('shows the amounts each step uses under it, scaled too', () => {
+    const { root } = open();
+    const uses = (i: number) => [...root.querySelectorAll(`[data-done]`)[i].closest('label')!.querySelectorAll('.use')].map((e) => e.textContent);
+    expect(uses(0)).toEqual(allIngredients(stew).slice(0, 5));
+    expect(uses(2)).toEqual([]);
+    expect(root.querySelectorAll('[data-done]')[2].closest('label')!.querySelector('.uses')).toBeNull();
+    root.querySelector<HTMLButtonElement>('[data-scale="2"]')!.click();
+    expect(uses(0)[1]).toBe('½ cup all-purpose flour (or cornstarch)');
+
+    const beans = open(recipeById('old-fashioned-baked-beans')!).root;
+    beans.querySelector<HTMLButtonElement>('[data-scale="2"]')!.click();
+    const first = [...beans.querySelectorAll('[data-done]')[0].closest('label')!.querySelectorAll('.use')].map((e) => e.textContent);
+    expect(first).toEqual(['2 pound dried navy beans', '3 teaspoons salt', '4 quarts cold water']);
+  });
+
+  it('scales recipes that don’t say how many they serve', () => {
+    const { root } = open(plain);
+    root.querySelector<HTMLButtonElement>('[data-scale="3"]')!.click();
+    expect(ingredients(root)[0]).toBe('3 slice bread');
   });
 });
 

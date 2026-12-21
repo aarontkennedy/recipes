@@ -24,11 +24,11 @@
   ],
   "steps": [
     { "items": [
-      "Shake the pork in a large zip-top bag with the flour, pepper and garlic powder until coated.",
-      "Warm the oil in a large pot over medium heat and cook the onion and fresh garlic 2 to 3 minutes, until translucent.",
+      { "text": "Shake the pork in a large zip-top bag with the flour, the first of the two salts listed, the pepper and the garlic powder until coated. (The original doesn’t say where this salt goes; the coating is the likely spot.)", "uses": [0, 1, 2, 3, 4] },
+      { "text": "Warm the oil in a large pot over medium heat and cook the onion and fresh garlic 2 to 3 minutes, until translucent.", "uses": [5, 6, 7] },
       "Add the pork and brown it, about 5 minutes.",
-      "Add the chile, enchilada sauce, stock and the second ½ teaspoon of salt. Bring to a boil, then cover and simmer on low for 45 minutes.",
-      "Add the potatoes, bring back to a boil, then simmer about 15 minutes until they're tender."
+      { "text": "Add the chile, enchilada sauce, stock and the second salt. Bring to a boil, then cover and simmer on low for 45 minutes.", "uses": [8, 9, 10, 11] },
+      { "text": "Add the potatoes, bring back to a boil, then simmer about 15 minutes until they're tender.", "uses": [12] }
     ] },
     { "section": "Slow cooker", "items": [
       "Put everything in the slow cooker, cover, and cook on high about 6 hours, until the pork and potatoes are tender. No need to brown the pork first."

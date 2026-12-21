@@ -29,13 +29,13 @@
     { "items": [
       "Heat the oven to 400°F and line a sheet pan with foil.",
       "Microwave the whole squash 2 minutes to soften the skin. Trim a thin slice off the bottom so it stands up, then cut it in half from top to bottom.",
-      "Oil the foil, then lay the halves cut side down and rub the skins with your oily hands. Roast 40 to 45 minutes until very tender. When cool enough, scoop out the seeds, then scoop out the flesh.",
-      "Meanwhile, cook the bacon in a Dutch oven over medium until crisp. Lift it out and keep it for garnish. Leave about 2 tablespoons of fat in the pot.",
-      "Add the onion, apple, bell pepper, garlic, cumin, curry powder and cinnamon. Cook 8 to 10 minutes until soft.",
-      "Add the broth and squash. Cover with the lid slightly open and cook 20 minutes, until everything is very soft.",
-      "Off the heat, add the thyme and blend smooth with a stick blender. (In a regular blender, let it cool first and vent the lid with a towel over it.)",
-      "Stir in the half and half, then add salt and plenty of pepper to taste.",
-      "Serve topped with feta, the bacon and a few thyme leaves."
+      { "text": "Oil the foil, then lay the halves cut side down and rub the skins with your oily hands. Roast 40 to 45 minutes until very tender. When cool enough, scoop out the seeds, then scoop out the flesh.", "uses": [0, 1] },
+      { "text": "Meanwhile, cook the bacon in a Dutch oven over medium until crisp. Lift it out and keep it for garnish. Leave about 2 tablespoons of fat in the pot.", "uses": [2] },
+      { "text": "Add the onion, apple, bell pepper, garlic, cumin, curry powder and cinnamon. Cook 8 to 10 minutes until soft.", "uses": [3, 5, 6, 4, 7, 8, 9] },
+      { "text": "Add the broth and squash. Cover with the lid slightly open and cook 20 minutes, until everything is very soft.", "uses": [10] },
+      { "text": "Off the heat, add the thyme and blend smooth with a stick blender. (In a regular blender, let it cool first and vent the lid with a towel over it.)", "uses": [11] },
+      { "text": "Stir in the half and half, then add salt and plenty of pepper to taste.", "uses": [13, 12, 14] },
+      { "text": "Serve topped with feta, the bacon and a few thyme leaves.", "uses": [15] }
     ] }
   ],
   "notes": {

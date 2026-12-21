@@ -20,9 +20,9 @@
   "steps": [
     { "items": [
       "Set a large bowl on a kitchen scale and zero it. Weighing gets the salt right, which is what makes fermenting work.",
-      "Finely dice the onions and add them. Seed and finely dice both peppers (leave the jalapeño seeds in for more heat) and add them, with the paprika, mustard seeds and celery seeds.",
-      "Pull off the cabbage's tired outer leaves, saving one clean leaf. Quarter the cabbage and slice it into thin ribbons, adding it to the bowl until everything weighs 1¾ pounds (800 g).",
-      "Sprinkle in the salt and mix. Squeeze and massage it for 2 to 5 minutes, until it shrinks and a puddle of brine collects when you tilt the bowl.",
+      { "text": "Finely dice the onions and add them. Seed and finely dice both peppers (leave the jalapeño seeds in for more heat) and add them, with the paprika, mustard seeds and celery seeds.", "uses": [1, 2, 3, 4, 5, 6] },
+      { "text": "Pull off the cabbage's tired outer leaves, saving one clean leaf. Quarter the cabbage and slice it into thin ribbons, adding it to the bowl until everything weighs 1¾ pounds (800 g).", "uses": [0] },
+      { "text": "Sprinkle in the salt and mix. Squeeze and massage it for 2 to 5 minutes, until it shrinks and a puddle of brine collects when you tilt the bowl.", "uses": [7] },
       "Pack it into a quart wide-mouth jar a handful at a time, pressing down hard so the brine rises over the top and no air pockets remain. Leave at least an inch of space at the top, and pour in any brine left in the bowl.",
       "Lay the saved cabbage leaf on top, weigh it down with a small jelly jar or fermenting weight, and screw a lid on loosely so gas can escape. Label it with the date.",
       "Stand the jar in a shallow dish, out of direct sun, to ferment. Taste after a week; leave it up to 4 weeks for more sourness.",

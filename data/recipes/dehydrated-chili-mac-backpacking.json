@@ -28,16 +28,16 @@
   "steps": [
     { "section": "At home", "items": [
       "Start with clean hands, tools and counters, and heat the dehydrator to 145°F.",
-      "Mix the beef with the breadcrumbs until even (they keep it from drying into gravel). Wash your hands again.",
-      "Cook the beef, onion and garlic in a nonstick pan over medium heat, breaking up the meat, about 10 minutes, until no pink remains and the onion is soft.",
-      "Stir in the tomato paste and spices, then the broth and macaroni. Simmer until the pasta is just starting to soften.",
-      "Stir the cornstarch into 3 tablespoons of water, add it to the pan and cook 1 minute more. Take it off the heat and stir in the drained beans.",
-      "Spread the chili mac thinly on dehydrator trays lined with fruit-leather sheets, parchment or silicone, with the green onions in a spare spot.",
+      { "text": "Mix the beef with the breadcrumbs until even (they keep it from drying into gravel). Wash your hands again.", "uses": [0, 1] },
+      { "text": "Cook the beef, onion and garlic in a nonstick pan over medium heat, breaking up the meat, about 10 minutes, until no pink remains and the onion is soft.", "uses": [2, 3] },
+      { "text": "Stir in the tomato paste and spices, then the broth and macaroni. Simmer until the pasta is just starting to soften.", "uses": [4, 5, 6, 7, 8, 9, 10] },
+      { "text": "Stir the cornstarch into the water, add it to the pan and cook 1 minute more. Take it off the heat and stir in the drained beans.", "uses": [12, "3 tablespoons water", 11] },
+      { "text": "Spread the chili mac thinly on dehydrator trays lined with fruit-leather sheets, parchment or silicone, with the green onions in a spare spot.", "uses": [13] },
       "Dry at 145°F for 6 to 12 hours, blotting off any fat that rises a few times (and rotating the trays if your dehydrator needs it). It's done when hard and no longer tacky.",
       "Let it cool completely before packing."
     ] },
     { "section": "To pack", "items": [
-      "Divide into single portions in zip-top bags, adding a tablespoon of cheese powder to each. Pack about a tablespoon of olive oil per serving in a sealed bottle or packets."
+      { "text": "Divide into single portions in zip-top bags, adding a tablespoon of cheese powder to each. Pack about a tablespoon of olive oil per serving in a sealed bottle or packets.", "uses": [15, 14] }
     ] },
     { "section": "On the trail", "items": [
       "Put a portion in your pot with about 300 ml (1¼ cups) water, cover, bring to a boil and boil 1 minute.",

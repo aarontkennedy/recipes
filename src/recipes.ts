@@ -8,6 +8,30 @@ export interface Group {
   items: string[];
 }
 
+/**
+ * A step, with the ingredients it uses when they're marked: each is its place in the whole
+ * ingredient list (from 0), or our own line for part of one ("2 cups water" of 6).
+ */
+export type Step = string | { text: string; uses: (number | string)[] };
+
+export interface StepGroup {
+  section?: string;
+  items: Step[];
+}
+
+/** A step's words. */
+export const stepText = (s: Step) => (typeof s === 'string' ? s : s.text);
+
+/** The ingredient lines a step uses. */
+export function stepUses(r: Recipe, s: Step): string[] {
+  if (typeof s === 'string') return [];
+  const lines = allIngredients(r);
+  return s.uses.map((u) => (typeof u === 'number' ? lines[u] : u));
+}
+
+/** Every ingredient line, in order, ignoring sections. */
+export const allIngredients = (r: Recipe) => r.ingredients.flatMap((g) => g.items);
+
 export interface Recipe {
   id: string;
   title: string;
@@ -21,7 +45,8 @@ export interface Recipe {
   /** Minutes. */
   time?: { prep?: number; cook?: number; total?: number };
   ingredients: Group[];
-  steps: Group[];
+  /** Each step can list the ingredients it uses, shown under it so there's no scrolling back up. */
+  steps: StepGroup[];
   notes: {
     /** Tips and swaps from the recipe itself. */
     author: string[];

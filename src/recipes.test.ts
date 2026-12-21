@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { RECIPES, allTags, minutes, recipeById, search, type Recipe } from './recipes';
+import { RECIPES, allIngredients, allTags, minutes, recipeById, search, stepText, stepUses, type Recipe } from './recipes';
 import sources from '../data/sources.json';
 
 const recipe = (over: Partial<Recipe>): Recipe => ({
@@ -29,6 +29,8 @@ describe('the recipe files', () => {
 
   it.each(RECIPES.map((r) => [r.id, r]))('%s is complete and credits its source', (_id, r) => {
     expect(r.title.trim()).not.toBe('');
+    // The card shows the site under the title, so the title doesn't repeat it.
+    expect(r.title.toLowerCase()).not.toContain(r.source.site.toLowerCase().replace(/^the /, ''));
     expect(r.summary.trim()).not.toBe('');
     expect(r.tags.length).toBeGreaterThan(0);
     for (const t of r.tags) expect(t).toBe(t.toLowerCase());
@@ -40,6 +42,19 @@ describe('the recipe files', () => {
     expect(r.source.copied).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     if (r.serves !== undefined) expect(r.serves).toBeGreaterThan(0);
     for (const v of Object.values(r.time ?? {})) expect(Number.isInteger(v) && v > 0).toBe(true);
+  });
+
+  it.each(RECIPES.map((r) => [r.id, r]))('%s shows each ingredient under the steps that use it', (_id, r) => {
+    const count = allIngredients(r).length;
+    const uses = r.steps.flatMap((g) => g.items).flatMap((s) => (typeof s === 'string' ? [] : s.uses));
+    for (const u of uses) {
+      if (typeof u === 'number') expect(Number.isInteger(u) && u >= 0 && u < count).toBe(true);
+      else expect(u.trim()).not.toBe('');
+    }
+    // Every ingredient turns up under some step, unless it's split between steps in parts.
+    const shown = new Set(uses);
+    const split = uses.some((u) => typeof u === 'string');
+    for (let i = 0; i < count; i++) if (!split) expect(shown, allIngredients(r)[i]).toContain(i);
   });
 
   it('come only from the bookmarked pages', () => {
@@ -90,6 +105,21 @@ describe('finding a recipe', () => {
   it('lists the tags, most used first, then by name', () => {
     expect(allTags(list)).toEqual(['stew', 'beef', 'dessert', 'venison']);
     expect(allTags()).toContain('soup');
+  });
+});
+
+describe('steps', () => {
+  const r = recipe({
+    ingredients: [{ items: ['1 cup flour'] }, { section: 'Glaze', items: ['2 tbsp sugar'] }],
+    steps: [{ items: ['Heat the oven.', { text: 'Mix.', uses: [0, 1, '1 tbsp water'] }] }],
+  });
+
+  it('give their words and the ingredient lines they use', () => {
+    const [plain, mix] = r.steps[0].items;
+    expect(stepText(plain)).toBe('Heat the oven.');
+    expect(stepUses(r, plain)).toEqual([]);
+    expect(stepText(mix)).toBe('Mix.');
+    expect(stepUses(r, mix)).toEqual(['1 cup flour', '2 tbsp sugar', '1 tbsp water']);
   });
 });
 

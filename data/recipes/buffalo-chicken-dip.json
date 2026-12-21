@@ -18,13 +18,15 @@
   "steps": [
     { "items": [
       "Heat the oven to 350°F.",
-      "Warm the chicken with the wing sauce in a skillet over medium heat, breaking up any big pieces. Stir in the cream cheese and ranch and keep stirring until smooth and warm.",
-      "Stir in the cheddar. Spread in a shallow dish or pie pan and scatter blue cheese over the top (or over just half, for anyone who doesn't like it).",
+      { "text": "Warm the chicken with the wing sauce in a skillet over medium heat, breaking up any big pieces. Stir in the cream cheese and ranch and keep stirring until smooth and warm.", "uses": [0, 3, 1, 2] },
+      { "text": "Stir in the cheddar. Spread in a shallow dish or pie pan and scatter blue cheese over the top (or over just half, for anyone who doesn't like it).", "uses": [4, 5] },
       "Bake 15 to 20 minutes, or microwave, until the cheese melts. Serve with chips."
     ] }
   ],
   "notes": {
-    "author": ["The recipe came to the author from Kim Denney."],
+    "author": [
+      "The recipe came to the author from Kim Denney."
+    ],
     "readers": [
       "A potluck and party favorite that never has leftovers; canned chicken makes it even quicker.",
       "You can put everything in a slow cooker instead.",

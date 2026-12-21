@@ -2,39 +2,26 @@
   "id": "the-best-grilled-chicken-breast",
   "title": "The Best Grilled Chicken Breast",
   "summary": "Juicy grilled chicken from technique, not marinades: sear hot, finish on indirect heat, rest, and squeeze grilled lemon over it.",
-  "tags": [
-    "chicken",
-    "grilling",
-    "dinner",
-    "quick"
-  ],
+  "tags": ["chicken", "grilling", "dinner", "quick"],
   "serves": 3,
-  "time": {
-    "prep": 5,
-    "cook": 25,
-    "total": 30
-  },
+  "time": { "prep": 5, "cook": 25, "total": 30 },
   "ingredients": [
-    {
-      "items": [
-        "3 boneless skinless chicken breasts",
-        "1 tablespoon extra virgin olive oil",
-        "1 teaspoon kosher salt",
-        "1/2 teaspoon freshly ground black pepper",
-        "2 lemons, halved"
-      ]
-    }
+    { "items": [
+      "3 boneless skinless chicken breasts",
+      "1 tablespoon extra virgin olive oil",
+      "1 teaspoon kosher salt",
+      "1/2 teaspoon freshly ground black pepper",
+      "2 lemons, halved"
+    ] }
   ],
   "steps": [
-    {
-      "items": [
-        "Set up the grill with one side at medium-high (about 450°F) for direct heat and the other side low for indirect heat. Brush the grates clean.",
-        "Rub the chicken with the oil and season well with salt and pepper.",
-        "Grill over the hot side, covered, 4 to 5 minutes until it releases easily. Flip and grill 4 to 5 minutes more.",
-        "Move to the cooler side for 5 to 8 minutes, until firm and opaque all through and 160°F inside. Halfway through, grill the lemon halves cut side down for 3 to 5 minutes, then move them to the top rack.",
-        "Rest the chicken under foil for 5 minutes (it climbs to 165°F), then squeeze the grilled lemon over it."
-      ]
-    }
+    { "items": [
+      "Set up the grill with one side at medium-high (about 450°F) for direct heat and the other side low for indirect heat. Brush the grates clean.",
+      { "text": "Rub the chicken with the oil and season well with salt and pepper.", "uses": [0, 1, 2, 3] },
+      "Grill over the hot side, covered, 4 to 5 minutes until it releases easily. Flip and grill 4 to 5 minutes more.",
+      { "text": "Move to the cooler side for 5 to 8 minutes, until firm and opaque all through and 160°F inside. Halfway through, grill the lemon halves cut side down for 3 to 5 minutes, then move them to the top rack.", "uses": [4] },
+      "Rest the chicken under foil for 5 minutes (it climbs to 165°F), then squeeze the grilled lemon over it."
+    ] }
   ],
   "notes": {
     "author": [
@@ -44,9 +31,5 @@
       "Readers' favorite part is the grilled lemon."
     ]
   },
-  "source": {
-    "site": "Foodie Crush",
-    "url": "https://www.foodiecrush.com/the-best-grilled-chicken-breast-recipe-and-a-giveaway/",
-    "copied": "2026-12-20"
-  }
+  "source": { "site": "Foodie Crush", "url": "https://www.foodiecrush.com/the-best-grilled-chicken-breast-recipe-and-a-giveaway/", "copied": "2026-12-20" }
 }

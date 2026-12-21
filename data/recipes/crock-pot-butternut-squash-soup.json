@@ -23,14 +23,16 @@
   ],
   "steps": [
     { "items": [
-      "Put the squash, onion, carrot, garlic, thyme and sage in a large slow cooker. Pour in the broth and season with salt, pepper and the cayenne.",
+      { "text": "Put the squash, onion, carrot, garlic, thyme and sage in a large slow cooker. Pour in the broth and season with salt, pepper and the cayenne.", "uses": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] },
       "Cover and cook until the squash is very soft: 8 hours on low or 4 on high.",
       "Fish out the herb stems and blend the soup smooth with an immersion blender.",
-      "Stir in a little cream and top with parsley."
+      { "text": "Stir in a little cream and top with parsley.", "uses": [10, 11] }
     ] }
   ],
   "notes": {
-    "author": ["Start it in the morning and dinner's nearly done when you get home."],
+    "author": [
+      "Start it in the morning and dinner's nearly done when you get home."
+    ],
     "readers": [
       "Opinions are split: many love it, but some found it bland. Those who make it often add much more cayenne and a bit more garlic.",
       "A few prefer roasting the squash first for a deeper flavor.",

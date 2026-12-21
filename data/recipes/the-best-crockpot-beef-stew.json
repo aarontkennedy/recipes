@@ -28,9 +28,9 @@
   ],
   "steps": [
     { "items": [
-      "Put everything except the peas, corn, flour and water in a 6-quart slow cooker. Cook on low 10 hours or high 6 to 7 hours.",
-      "About 30 minutes before serving, stir the flour and water together and stir it into the stew to thicken it.",
-      "Add the peas and corn, cover, and cook 30 minutes more."
+      { "text": "Put everything except the peas, corn, flour and water in a 6-quart slow cooker. Cook on low 10 hours or high 6 to 7 hours.", "uses": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] },
+      { "text": "About 30 minutes before serving, stir the flour and water together and stir it into the stew to thicken it.", "uses": [15, 16] },
+      { "text": "Add the peas and corn, cover, and cook 30 minutes more.", "uses": [13, 14] }
     ] }
   ],
   "notes": {

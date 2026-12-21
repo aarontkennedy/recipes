@@ -19,8 +19,8 @@
   ],
   "steps": [
     { "items": [
-      "In a large (6-quart) slow cooker, stir together the aminos, water, ginger, garlic powder, sweetener and molasses if you're using it.",
-      "Pat the chicken dry, season it with salt and pepper, and add it to the pot.",
+      { "text": "In a large (6-quart) slow cooker, stir together the aminos, water, ginger, garlic powder, sweetener and molasses if you're using it.", "uses": [0, 1, 2, 3, 4, 5] },
+      { "text": "Pat the chicken dry, season it with salt and pepper, and add it to the pot.", "uses": [6, 7] },
       "Cook 5 to 6 hours on high or 7 to 8 on low, until thighs and legs reach 175°F inside."
     ] }
   ],

@@ -22,10 +22,10 @@
   ],
   "steps": [
     { "items": [
-      "Put the zucchini, onion, potato, garlic, broth, salt and pepper in a covered saucepan over medium-high heat.",
+      { "text": "Put the zucchini, onion, potato, garlic, broth, salt and pepper in a covered saucepan over medium-high heat.", "uses": [0, 1, 2, 3, 4, 5, 6] },
       "Bring to a boil, then simmer 20 to 25 minutes, until the zucchini and potato are soft.",
       "Off the heat, blend until completely smooth, with an immersion blender or in batches in a blender.",
-      "Serve topped with a spoonful of yogurt sauce or sour cream, a drizzle of olive oil, a squeeze of lemon and the herbs."
+      { "text": "Serve topped with a spoonful of yogurt sauce or sour cream, a drizzle of olive oil, a squeeze of lemon and the herbs.", "uses": [7, 10, 8, 9] }
     ] }
   ],
   "notes": {

@@ -20,9 +20,9 @@
   ],
   "steps": [
     { "items": [
-      "Bring the beans, salt and 2 quarts of the water to a boil in a large pot. Boil 2 minutes, then take off the heat and let stand 1 hour. Drain and throw out the water.",
-      "Cover the beans with the other 2 quarts of water, bring to a boil, then cover and simmer 1½ to 2 hours until tender. Drain, saving the liquid.",
-      "Heat the oven to 325°F. Stir 1 cup of the saved liquid into the beans with the onion, molasses, bacon, brown sugar, mustard and pepper. Pour into a greased 2½-quart baking dish.",
+      { "text": "Bring the beans, salt and half the water to a boil in a large pot. Boil 2 minutes, then take off the heat and let stand 1 hour. Drain and throw out the water.", "uses": [0, 1, "2 quarts cold water"] },
+      { "text": "Cover the beans with the rest of the water, bring to a boil, then cover and simmer 1½ to 2 hours until tender. Drain, saving the liquid.", "uses": ["2 quarts cold water"] },
+      { "text": "Heat the oven to 325°F. Stir 1 cup of the saved liquid (more if you scaled up) into the beans with the onion, molasses, bacon, brown sugar, mustard and pepper. Pour into a greased 2½-quart baking dish.", "uses": [3, 4, 5, 6, 7, 8] },
       "Cover and bake 3 to 3½ hours, until as thick as you like. Stir now and then, adding more of the saved liquid if it gets dry."
     ] }
   ],

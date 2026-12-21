@@ -1,14 +1,23 @@
-// A recipe's page: where it's from, how long it takes, servings to scale it by, ingredients and
-// steps to tick off as you go, and the notes. Keep screen on holds off the phone's sleep while
+// A recipe's page: where it's from, how long it takes, how much to make (½× to 4×), ingredients and
+// steps to tick off as you go (each with the amounts it uses under it), and the notes. Keep screen on holds off the phone's sleep while
 // you cook (where the browser allows it).
-import { minutes, type Group, type Recipe } from './recipes';
+import { minutes, stepText, stepUses, type Recipe, type Step } from './recipes';
 import { cookingOf, saveCooking, type Cooking } from './store';
-import { scaleLine } from './scale';
+import { formatAmount, scaleLine } from './scale';
 import { CHEVRON, esc } from './html';
 
 interface Lock {
   release(): Promise<void>;
 }
+
+/** Half, the original, and multiples: what scaling offers. */
+const SCALES: [number, string][] = [
+  [0.5, '½×'],
+  [1, '1×'],
+  [2, '2×'],
+  [3, '3×'],
+  [4, '4×'],
+];
 
 const wakeLock = () => (navigator as Navigator & { wakeLock?: { request(type: 'screen'): Promise<Lock> } }).wakeLock;
 
@@ -42,11 +51,11 @@ export class RecipePage {
     this.lock = null;
   }
 
-  private get serves(): number | undefined {
-    return this.cooking.serves ?? this.recipe.serves;
+  private get factor(): number {
+    return this.cooking.scale ?? 1;
   }
 
-  private list(groups: Group[], kind: 'got' | 'done', item: (text: string, n: number) => string): string {
+  private list<T>(groups: { section?: string; items: T[] }[], kind: 'got' | 'done', item: (it: T, n: number) => string): string {
     let n = 0;
     return groups
       .map(
@@ -69,11 +78,12 @@ export class RecipePage {
       r.time?.total ? `Total ${minutes(r.time.total)}` : '',
       r.makes ? `Makes ${r.makes}` : '',
     ].filter(Boolean);
-    const serves = r.serves
-      ? `<div class="field"><span class="field-label" id="serves-label">Servings</span>
-  <div class="stepper"><button type="button" data-serves="-1" aria-label="Fewer servings">−</button><span class="stepper-value" data-serves-value aria-labelledby="serves-label"></span><button type="button" data-serves="1" aria-label="More servings">+</button></div></div>
-  <p class="hint" data-scaled hidden>Amounts are scaled from ${r.serves}. Check anything that doesn’t scale simply, like eggs, pan sizes and cooking times.</p>`
-      : '';
+    if (r.serves) facts.push('');
+    const scale = `<div class="field"><span class="field-label" id="scale-label">Make</span>
+  <div class="segmented" role="group" aria-labelledby="scale-label">${SCALES.map(
+    ([n, label]) => `<button type="button" data-scale="${n}" aria-pressed="false" aria-label="${n === 1 ? 'The original amount' : `${label} the recipe`}">${label}</button>`,
+  ).join('')}</div></div>
+  <p class="hint" data-scaled hidden>Check anything that doesn’t scale simply, like eggs, pan sizes and cooking times.</p>`;
     const notes = [
       r.notes.author.length ? `<h3>From the recipe</h3><ul class="notes">${r.notes.author.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '',
       r.notes.readers.length ? `<h3>From readers’ comments</h3><ul class="notes">${r.notes.readers.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '',
@@ -83,11 +93,11 @@ export class RecipePage {
   <h1>${esc(r.title)}</h1>
   <p class="summary">${esc(r.summary)}</p>
   <p class="credit">From <a href="${esc(r.source.url)}">${esc(r.source.site)}</a>${by}.${archive}</p>
-  ${facts.length ? `<p class="facts">${facts.map((f) => `<span>${esc(f)}</span>`).join('')}</p>` : ''}
-  ${serves}
+  ${facts.length ? `<p class="facts">${facts.map((f) => (f ? `<span>${esc(f)}</span>` : '<span data-serves></span>')).join('')}</p>` : ''}
+  ${scale}
   ${wakeLock() ? '<button type="button" class="btn secondary wide" data-wake aria-pressed="false">Keep screen on</button>' : ''}
   <section><h2>Ingredients</h2><div data-ingredients></div></section>
-  <section><h2>Steps</h2>${this.list(r.steps, 'done', (text, n) => `<span class="n">${n}</span><span>${esc(text)}</span>`)}</section>
+  <section><h2>Steps</h2>${this.list(r.steps, 'done', (step: Step, n) => `<span class="n">${n}</span><span class="step-body"><span>${esc(stepText(step))}</span>${stepUses(r, step).length ? `<span class="uses" data-uses="${n - 1}"></span>` : ''}</span>`)}</section>
   ${notes ? `<section><h2>Notes</h2>${notes}</section>` : ''}
   <button type="button" class="btn secondary wide" data-reset hidden>Start over</button>
   <footer class="source">
@@ -100,15 +110,18 @@ export class RecipePage {
   /** Redraws what changes: the scaled ingredients, the ticks, and Start over. */
   private refresh(): void {
     const r = this.recipe;
-    const factor = r.serves && this.serves ? this.serves / r.serves : 1;
-    this.root.querySelector('[data-ingredients]')!.innerHTML = this.list(r.ingredients, 'got', (text) => `<span>${esc(scaleLine(text, factor))}</span>`);
+    const factor = this.factor;
+    this.root.querySelector('[data-ingredients]')!.innerHTML = this.list(r.ingredients, 'got', (text: string) => `<span>${esc(scaleLine(text, factor))}</span>`);
+    const steps = r.steps.flatMap((g) => g.items);
+    this.root.querySelectorAll<HTMLElement>('[data-uses]').forEach((el) => {
+      el.innerHTML = stepUses(r, steps[Number(el.dataset.uses)]).map((line) => `<span class="use">${esc(scaleLine(line, factor))}</span>`).join('');
+    });
     this.root.querySelectorAll<HTMLInputElement>('[data-got]').forEach((b) => (b.checked = this.cooking.got.includes(b.dataset.got!)));
     this.root.querySelectorAll<HTMLInputElement>('[data-done]').forEach((b) => (b.checked = this.cooking.done.includes(b.dataset.done!)));
-    const value = this.root.querySelector('[data-serves-value]');
-    if (value) {
-      value.textContent = String(this.serves);
-      this.root.querySelector<HTMLElement>('[data-scaled]')!.hidden = factor === 1;
-    }
+    this.root.querySelectorAll<HTMLButtonElement>('[data-scale]').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.scale) === factor)));
+    this.root.querySelector<HTMLElement>('[data-scaled]')!.hidden = factor === 1;
+    const serves = this.root.querySelector('[data-serves]');
+    if (serves) serves.textContent = `Serves ${formatAmount(r.serves! * factor)}`;
     this.root.querySelector<HTMLElement>('[data-reset]')!.hidden = !this.cooking.got.length && !this.cooking.done.length && factor === 1;
   }
 
@@ -132,9 +145,9 @@ export class RecipePage {
   private readonly onClick = (ev: Event): void => {
     const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!b) return;
-    if (b.dataset.serves) {
-      const next = Math.max(1, this.serves! + Number(b.dataset.serves));
-      this.cooking.serves = next === this.recipe.serves ? undefined : next;
+    if (b.dataset.scale) {
+      const n = Number(b.dataset.scale);
+      this.cooking.scale = n === 1 ? undefined : n;
       this.save();
     } else if (b.dataset.reset !== undefined) {
       this.cooking = { got: [], done: [] };

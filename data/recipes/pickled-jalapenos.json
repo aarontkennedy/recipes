@@ -15,8 +15,8 @@
   ],
   "steps": [
     { "items": [
-      "Stir the salt into the water and let it dissolve.",
-      "Put the garlic in a wide-mouth quart jar, then pack in the jalapeño slices, leaving about 2 inches at the top.",
+      { "text": "Stir the salt into the water and let it dissolve.", "uses": [0, 1] },
+      { "text": "Put the garlic in a wide-mouth quart jar, then pack in the jalapeño slices, leaving about 2 inches at the top.", "uses": [2, 3] },
       "Pour in brine to cover the peppers by about an inch.",
       "Hold the slices under the brine with a glass weight and fit a fermenting lid.",
       "Taste at 5 days. For more sour, give them another 1 to 2 days.",

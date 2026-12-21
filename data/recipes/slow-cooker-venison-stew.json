@@ -2,53 +2,39 @@
   "id": "slow-cooker-venison-stew",
   "title": "Slow Cooker Venison Stew",
   "summary": "Thick, hearty deer stew with potatoes, root vegetables, red wine and Herbes de Provence.",
-  "tags": [
-    "venison",
-    "wild game",
-    "stew",
-    "slow cooker",
-    "dinner"
-  ],
+  "tags": ["venison", "wild game", "stew", "slow cooker", "dinner"],
   "serves": 6,
-  "time": {
-    "prep": 15,
-    "cook": 480,
-    "total": 495
-  },
+  "time": { "prep": 15, "cook": 480, "total": 495 },
   "ingredients": [
-    {
-      "items": [
-        "2 lbs. venison stew meat (or elk, antelope, moose, beef, bear – really any red meat)",
-        "¼ cup all purpose flour",
-        "2 tsp. salt, divided",
-        "1 tsp. pepper",
-        "1-2 Tbsp. high heat tolerant oil or fat (duck/deer/beef fat, avocado oil, clarified butter)",
-        "1 lb. baby, gold potatoes, quartered",
-        "3-4 large carrots, diced",
-        "3 celery stalks, diced",
-        "1 onion, diced",
-        "4-5 garlic cloves, minced",
-        "2 tsp. Herbs de Provence",
-        "1 (15oz.) can diced tomatoes, drained",
-        "4 cups beef or venison stock",
-        "½ cup red wine (dry red like a Cabernet or Bordeaux is lovely)",
-        "5-10 dashes Worcestershire sauce",
-        "Optional: 3 Tbsp. corn starch, arrowroot powder or tapioca starch"
-      ]
-    }
+    { "items": [
+      "2 lbs. venison stew meat (or elk, antelope, moose, beef, bear – really any red meat)",
+      "¼ cup all purpose flour",
+      "2 tsp. salt, divided",
+      "1 tsp. pepper",
+      "1-2 Tbsp. high heat tolerant oil or fat (duck/deer/beef fat, avocado oil, clarified butter)",
+      "1 lb. baby, gold potatoes, quartered",
+      "3-4 large carrots, diced",
+      "3 celery stalks, diced",
+      "1 onion, diced",
+      "4-5 garlic cloves, minced",
+      "2 tsp. Herbs de Provence",
+      "1 (15oz.) can diced tomatoes, drained",
+      "4 cups beef or venison stock",
+      "½ cup red wine (dry red like a Cabernet or Bordeaux is lovely)",
+      "5-10 dashes Worcestershire sauce",
+      "Optional: 3 Tbsp. corn starch, arrowroot powder or tapioca starch"
+    ] }
   ],
   "steps": [
-    {
-      "items": [
-        "Mix the flour with 1 teaspoon of the salt and ½ teaspoon of the pepper. Pat the venison very dry, then toss it in the flour until coated.",
-        "Heat the oil or fat in a large skillet over medium-high and sear the meat on all sides, in batches so it isn't crowded.",
-        "Put the meat and potatoes in the bottom of the slow cooker.",
-        "Layer in the carrots, celery, onion, garlic, herbs, the rest of the salt and pepper, tomatoes, stock, wine and Worcestershire.",
-        "Cook on low 8 to 9 hours.",
-        "For a thicker stew, after about 6 hours stir the starch into a few spoonfuls of the broth, stir that back in, and leave the lid ajar for the rest of the time.",
-        "Serve with crusty bread."
-      ]
-    }
+    { "items": [
+      { "text": "Mix the flour with half the salt and half the pepper. Pat the venison very dry, then toss it in the flour until coated.", "uses": [1, "1 tsp. salt", "½ tsp. pepper", 0] },
+      { "text": "Heat the oil or fat in a large skillet over medium-high and sear the meat on all sides, in batches so it isn't crowded.", "uses": [4] },
+      { "text": "Put the meat and potatoes in the bottom of the slow cooker.", "uses": [5] },
+      { "text": "Layer in the carrots, celery, onion, garlic, herbs, the rest of the salt and pepper, tomatoes, stock, wine and Worcestershire.", "uses": [6, 7, 8, 9, 10, "1 tsp. salt", "½ tsp. pepper", 11, 12, 13, 14] },
+      "Cook on low 8 to 9 hours.",
+      { "text": "For a thicker stew, after about 6 hours stir the starch into a few spoonfuls of the broth, stir that back in, and leave the lid ajar for the rest of the time.", "uses": [15] },
+      "Serve with crusty bread."
+    ] }
   ],
   "notes": {
     "author": [
@@ -66,10 +52,5 @@
       "Gamey flavor mostly comes from fat and silver skin left on the meat, so trim it well."
     ]
   },
-  "source": {
-    "site": "Miss Allie's Kitchen",
-    "author": "Miss AK",
-    "url": "https://www.missallieskitchen.com/slow-cooker-venison-stew/",
-    "copied": "2026-12-20"
-  }
+  "source": { "site": "Miss Allie's Kitchen", "author": "Miss AK", "url": "https://www.missallieskitchen.com/slow-cooker-venison-stew/", "copied": "2026-12-20" }
 }

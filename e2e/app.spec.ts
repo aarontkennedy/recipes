@@ -12,9 +12,11 @@ test('finds a recipe by search and tag, cooks from it, and comes back to it', as
   await expect(page.getByRole('heading', { name: 'Green Chile Stew' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Barefeet in the Kitchen' })).toHaveAttribute('href', /barefeetinthekitchen\.com/);
 
-  await page.getByRole('button', { name: 'More servings' }).click();
-  await page.getByRole('button', { name: 'More servings' }).click();
-  await expect(page.getByText('¾ teaspoon kosher salt', { exact: false }).first()).toBeVisible();
+  await page.getByRole('button', { name: '2× the recipe' }).click();
+  await expect(page.getByText('Serves 8')).toBeVisible();
+  await expect(page.getByText('1 teaspoon kosher salt', { exact: false }).first()).toBeVisible();
+  const firstStep = page.locator('.step').first();
+  await expect(firstStep.locator('.use').nth(1)).toHaveText('½ cup all-purpose flour (or cornstarch)');
   await page.getByText('olive oil', { exact: false }).first().click();
   await page.getByText('Shake the pork').click();
   await expect(page.locator('[data-done="0.0"]')).toBeChecked();
@@ -25,10 +27,10 @@ test('finds a recipe by search and tag, cooks from it, and comes back to it', as
 
   await page.reload();
   await page.locator('.cooking').getByRole('link', { name: /Green Chile Stew/ }).click();
-  await expect(page.locator('[data-serves-value]')).toHaveText('6');
+  await expect(page.getByRole('button', { name: '2× the recipe' })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('[data-got="0.5"]')).toBeChecked();
   await page.getByRole('button', { name: 'Start over' }).click();
-  await expect(page.locator('[data-serves-value]')).toHaveText('4');
+  await expect(page.getByText('Serves 4')).toBeVisible();
   await expect(page.locator('[data-got="0.5"]')).not.toBeChecked();
 });
 

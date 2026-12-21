@@ -25,9 +25,9 @@
   "steps": [
     { "items": [
       "Heat the oven to 375°F.",
-      "Mix the beef, salt, pepper, onion, green pepper, egg, oats and tomatoes, by hand if needed, just until combined. Don't overwork it.",
+      { "text": "Mix the beef, salt, pepper, onion, green pepper, egg, oats and tomatoes, by hand if needed, just until combined. Don't overwork it.", "uses": [0, 1, 2, 3, 4, 5, 7, 6] },
       "Shape into a loaf in a baking dish.",
-      "Stir the ketchup, brown sugar and mustard together and spread it over the loaf before it goes in the oven.",
+      { "text": "Stir the ketchup, brown sugar and mustard together and spread it over the loaf before it goes in the oven.", "uses": [8, 9, 10] },
       "Bake uncovered for 1 hour. Twice during baking, tip the dish and spoon off the fat."
     ] }
   ],

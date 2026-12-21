@@ -13,7 +13,7 @@
     { "items": [
       "Heat the oven to 170°F.",
       "Wash the fruit and cut it in half.",
-      "Cook the fruit and water in a large pot over medium-low, stirring now and then, until it has completely broken down.",
+      { "text": "Cook the fruit and water in a large pot over medium-low, stirring now and then, until it has completely broken down.", "uses": [0, 1] },
       "Let it cool, then blend smooth in a food processor or blender.",
       "Spread it ½ inch thick on a baking sheet lined with parchment or a silicone mat.",
       "Dry in the oven 5 to 6 hours, until it's no longer tacky.",
@@ -21,6 +21,9 @@
       "Store in an airtight container."
     ] }
   ],
-  "notes": { "author": [], "readers": [] },
+  "notes": {
+    "author": [],
+    "readers": []
+  },
   "source": { "site": "Honestly Yum", "url": "https://honestlyyum.com/10862/lavashak-fruit-leather/", "copied": "2026-12-20" }
 }

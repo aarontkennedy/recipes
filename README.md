@@ -25,8 +25,15 @@ npm run check      # everything CI runs
    recipe's notes and readers' comments. `node scripts/digest.mjs --list` shows which are
    written up.
 4. Write `data/recipes/<id>.json` (the `Recipe` type in `src/recipes.ts`):
+   - **title** as the dish's name. No site name (the app shows the site under each title)
+     and no category in parentheses, like "(Backpacking)": that's a tag. A parenthesis that
+     says what the dish is, like "Lavashak (Fruit Leather)", is fine;
    - **ingredients** as published, with only stray HTML cleaned up;
-   - **steps** in our own words;
+   - **steps** in our own words. Each step lists the ingredients it uses, shown under it:
+     `{ "text": "…", "uses": [0, 2, "2 cups water"] }`. Numbers are places in the whole
+     ingredient list (from 0). A string is part of a divided ingredient. Don't put those
+     amounts in the step's words, because the list under it scales and the words don't;
+     write "half the oil" instead;
    - **notes**: `author` for the recipe's own tips, `readers` for what commenters agreed on.
      Only say what they actually said, and leave it empty when there's nothing useful;
    - **source** with the site, author, URL, `archive` if it came from the archive, and the date.

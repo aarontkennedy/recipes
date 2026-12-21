@@ -24,10 +24,10 @@
   ],
   "steps": [
     { "items": [
-      "Cut the venison into bite-size pieces, trimming off all the silvery sinew: left on, it turns tough.",
-      "Heat the oil in a large pot or Dutch oven over medium-high. Brown the venison for 5 to 7 minutes, then lift it out.",
-      "Lower the heat to medium. Cook the potatoes, carrots, celery and onion for 8 to 10 minutes, until starting to soften.",
-      "Stir in the garlic, herbes de Provence, salt and pepper for a minute. Add the tomatoes, stock and Worcestershire, return the venison, and bring to a boil.",
+      { "text": "Cut the venison into bite-size pieces, trimming off all the silvery sinew: left on, it turns tough.", "uses": [0] },
+      { "text": "Heat the oil in a large pot or Dutch oven over medium-high. Brown the venison for 5 to 7 minutes, then lift it out.", "uses": [1] },
+      { "text": "Lower the heat to medium. Cook the potatoes, carrots, celery and onion for 8 to 10 minutes, until starting to soften.", "uses": [2, 3, 4, 5] },
+      { "text": "Stir in the garlic, herbes de Provence, salt and pepper for a minute. Add the tomatoes, stock and Worcestershire, return the venison, and bring to a boil.", "uses": [6, 7, 8, 9, 10, 11, 12] },
       "Cover, turn the heat to low, and simmer 1 to 2 hours, until the venison is tender. Serve hot, ideally with crusty bread."
     ] }
   ],

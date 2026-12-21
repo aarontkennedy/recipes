@@ -18,10 +18,10 @@
   ],
   "steps": [
     { "items": [
-      "Bring the broth, onion, garlic and zucchini to a boil in a large pot over medium heat.",
+      { "text": "Bring the broth, onion, garlic and zucchini to a boil in a large pot over medium heat.", "uses": [3, 0, 1, 2] },
       "Lower the heat, cover, and simmer about 20 minutes until tender.",
-      "Off the heat, blend with a stick blender, add the sour cream, and blend again until smooth.",
-      "Season with salt and pepper and serve hot, with Parmesan if you like."
+      { "text": "Off the heat, blend with a stick blender, add the sour cream, and blend again until smooth.", "uses": [4] },
+      { "text": "Season with salt and pepper and serve hot, with Parmesan if you like.", "uses": [5, 6] }
     ] }
   ],
   "notes": {

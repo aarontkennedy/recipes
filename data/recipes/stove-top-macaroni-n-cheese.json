@@ -18,11 +18,11 @@
   ],
   "steps": [
     { "items": [
-      "Cook the macaroni as the package says.",
-      "Meanwhile, melt the butter in a saucepan over medium. Whisk in the flour and keep stirring 3 to 5 minutes to cook it.",
-      "Add the salt and pepper, then the warm milk a little at a time, stirring well after each addition.",
+      { "text": "Cook the macaroni as the package says.", "uses": [0] },
+      { "text": "Meanwhile, melt the butter in a saucepan over medium. Whisk in the flour and keep stirring 3 to 5 minutes to cook it.", "uses": [1, 2] },
+      { "text": "Add the salt and pepper, then the warm milk a little at a time, stirring well after each addition.", "uses": [3, 4, 5] },
       "Cook and stir until bubbling and thickened.",
-      "Add the cheese a handful at a time, letting each melt before the next.",
+      { "text": "Add the cheese a handful at a time, letting each melt before the next.", "uses": [6] },
       "Drain the macaroni and stir it into the sauce."
     ] }
   ],

@@ -27,14 +27,16 @@
   ],
   "steps": [
     { "items": [
-      "Layer the potatoes, carrots, onion and celery in a 5-quart slow cooker.",
-      "Coat the beef in the flour. Brown it in the oil in a large skillet, in batches so the pieces don't touch, and lay it over the vegetables.",
-      "Mix the tomatoes, broth, mustard, salt, pepper, thyme and browning sauce if using. Pour it into the hot skillet and scrape up the browned bits, then pour over the beef.",
-      "Cover and cook on low 7 to 8 hours, until the meat and vegetables are tender. Sprinkle with fresh thyme if you like."
+      { "text": "Layer the potatoes, carrots, onion and celery in a 5-quart slow cooker.", "uses": [0, 1, 2, 3] },
+      { "text": "Coat the beef in the flour. Brown it in the oil in a large skillet, in batches so the pieces don't touch, and lay it over the vegetables.", "uses": [4, 5, 6] },
+      { "text": "Mix the tomatoes, broth, mustard, salt, pepper, thyme and browning sauce if using. Pour it into the hot skillet and scrape up the browned bits, then pour over the beef.", "uses": [7, 8, 9, 10, 11, 12, 13] },
+      { "text": "Cover and cook on low 7 to 8 hours, until the meat and vegetables are tender. Sprinkle with fresh thyme if you like.", "uses": [14] }
     ] }
   ],
   "notes": {
-    "author": ["Crowding the skillet steams the meat instead of browning it, and you lose the deep flavor."],
+    "author": [
+      "Crowding the skillet steams the meat instead of browning it, and you lose the deep flavor."
+    ],
     "readers": []
   },
   "source": { "site": "Taste of Home", "author": "Lindsay D. Mattison", "url": "https://www.tasteofhome.com/recipes/slow-cooker-beef-stew", "copied": "2026-12-20" }

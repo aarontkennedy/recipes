@@ -18,10 +18,10 @@
   ],
   "steps": [
     { "items": [
-      "Blend the tomatoes, garlic and jalapeño.",
-      "Finely dice the onion and chop the cilantro.",
-      "Heat a little olive oil in a frying pan, add the tomato mixture, and bring it to a boil over medium-high. Take it off the heat as soon as it boils.",
-      "Pour into a bowl, stir in the onion and cilantro, and salt to taste."
+      { "text": "Blend the tomatoes, garlic and jalapeño.", "uses": [0, 3, 4] },
+      { "text": "Finely dice the onion and chop the cilantro.", "uses": [1, 2] },
+      { "text": "Heat a little olive oil in a frying pan, add the tomato mixture, and bring it to a boil over medium-high. Take it off the heat as soon as it boils.", "uses": [5] },
+      { "text": "Pour into a bowl, stir in the onion and cilantro, and salt to taste.", "uses": [6] }
     ] }
   ],
   "notes": {

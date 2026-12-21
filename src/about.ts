@@ -38,8 +38,9 @@ const html = `
   is slimy, or grows fuzzy mold. The app is provided as is, without any warranty.</p>
 
   <h2>While you cook</h2>
-  <p>Tap an ingredient to tick it off as you get it out, and tap a step when it’s done. Change the
-  servings and the amounts change with them. <b>Keep screen on</b> stops your phone from going dark
+  <p>Tap an ingredient to tick it off as you get it out, and tap a step when it’s done. Each step shows the amounts it uses, so there’s no scrolling
+  back up. Tap <b>2×</b> or
+  <b>3×</b> (or <b>½×</b>) and the amounts change to match. <b>Keep screen on</b> stops your phone from going dark
   while you cook. Your ticks are kept on this phone until you tap <b>Start over</b>.</p>
 
   <h2>Add it to your phone</h2>

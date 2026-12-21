@@ -2,52 +2,32 @@
   "id": "fermented-horseradish",
   "title": "Fermented Horseradish",
   "summary": "Fresh horseradish root, salted and fermented in a jar, then stirred into a creamy sour cream sauce.",
-  "tags": [
-    "fermenting",
-    "preserving",
-    "condiment",
-    "sauce"
-  ],
-  "time": {
-    "prep": 30,
-    "total": 4350
-  },
+  "tags": ["fermenting", "preserving", "condiment", "sauce"],
+  "time": { "prep": 30, "total": 4350 },
   "ingredients": [
-    {
-      "section": "Fermented horseradish",
-      "items": [
-        "8 ounces Fresh Horseradish Root, peeled and chopped",
-        "1 1/2 tsp Fine Sea Salt",
-        "2 tbsp water"
-      ]
-    },
-    {
-      "section": "Creamy horseradish sauce",
-      "items": [
-        "1/2 cup Sour Cream",
-        "2 tbsp Fermented Horseradish Root, more for a spicier sauce",
-        "1/4 tsp Lemon Juice, fresh or bottle",
-        "2 tsp fresh Chives, finely chopped"
-      ]
-    }
+    { "section": "Fermented horseradish", "items": [
+      "8 ounces Fresh Horseradish Root, peeled and chopped",
+      "1 1/2 tsp Fine Sea Salt",
+      "2 tbsp water"
+    ] },
+    { "section": "Creamy horseradish sauce", "items": [
+      "1/2 cup Sour Cream",
+      "2 tbsp Fermented Horseradish Root, more for a spicier sauce",
+      "1/4 tsp Lemon Juice, fresh or bottle",
+      "2 tsp fresh Chives, finely chopped"
+    ] }
   ],
   "steps": [
-    {
-      "section": "Fermented horseradish",
-      "items": [
-        "Scrub the root well, peel it, and cut it into 1-inch pieces.",
-        "Pulse in a food processor with the salt for about 2 minutes, until finely chopped. Scrape down the sides, add the water, and pulse to the texture you like.",
-        "Pack it into a clean mason jar and add water to cover, leaving ½ inch of space at the top.",
-        "Put the lid on and leave to ferment for at least 3 days, up to a week. Then keep it in the fridge."
-      ]
-    },
-    {
-      "section": "Creamy horseradish sauce",
-      "items": [
-        "Mix the sour cream, fermented horseradish, lemon juice and chives.",
-        "Cover and chill 2 hours before serving."
-      ]
-    }
+    { "section": "Fermented horseradish", "items": [
+      { "text": "Scrub the root well, peel it, and cut it into 1-inch pieces.", "uses": [0] },
+      { "text": "Pulse in a food processor with the salt for about 2 minutes, until finely chopped. Scrape down the sides, add the water, and pulse to the texture you like.", "uses": [1, 2] },
+      "Pack it into a clean mason jar and add water to cover, leaving ½ inch of space at the top.",
+      "Put the lid on and leave to ferment for at least 3 days, up to a week. Then keep it in the fridge."
+    ] },
+    { "section": "Creamy horseradish sauce", "items": [
+      { "text": "Mix the sour cream, fermented horseradish, lemon juice and chives.", "uses": [3, 4, 5, 6] },
+      "Cover and chill 2 hours before serving."
+    ] }
   ],
   "notes": {
     "author": [
@@ -56,10 +36,5 @@
     ],
     "readers": []
   },
-  "source": {
-    "site": "A Farm Girl in the Making",
-    "author": "Ann Accetta-Scott",
-    "url": "https://afarmgirlinthemaking.com/fermented-horseradish-root-homemade-horseradish/",
-    "copied": "2026-12-20"
-  }
+  "source": { "site": "A Farm Girl in the Making", "author": "Ann Accetta-Scott", "url": "https://afarmgirlinthemaking.com/fermented-horseradish-root-homemade-horseradish/", "copied": "2026-12-20" }
 }
