@@ -5,6 +5,7 @@ const overflow = (page: import('@playwright/test').Page) => page.evaluate(() => 
 test('finds a recipe by search and tag, cooks from it, and comes back to it', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('searchbox', { name: 'Search recipes' }).fill('chile');
+  await page.getByRole('button', { name: 'More tags' }).click();
   await page.getByRole('button', { name: 'stew', exact: true }).click();
   await expect(page.locator('[data-results] li')).toHaveCount(1);
   await page.getByRole('link', { name: /Green Chile Stew/ }).click();

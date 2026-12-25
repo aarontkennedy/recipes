@@ -1,0 +1,45 @@
+{
+  "id": "brussels-sprout-soup-with-potato",
+  "title": "Brussels Sprout Soup With Potato",
+  "summary": "Brussels sprouts and a little potato simmered in stock with herbes de Provence, blended smooth, and finished with milk and cheddar. Thick, creamy and done in half an hour.",
+  "tags": ["soup", "brussels sprouts", "potato", "quick", "vegetable"],
+  "serves": 4,
+  "time": { "prep": 15, "cook": 15, "total": 30 },
+  "ingredients": [
+    { "items": [
+      "5 cups Brussels sprouts (trimmed, cleaned, and sliced in halves)",
+      "1 cup potato (peeled and diced into similar sizes)",
+      "2 Tablespoon Olive oil (sub with butter)",
+      "1 cup onion (chopped)",
+      "2 garlic cloves (roughly chopped)",
+      "4 cups chicken stock",
+      "½ cup cheddar cheese (grated)",
+      "2 teaspoon Herb de Provence",
+      "Red pepper flakes to taste",
+      "¼ cup milk",
+      "Salt and black pepper to taste"
+    ] }
+  ],
+  "steps": [
+    { "items": [
+      { "text": "Warm the oil in a pot over medium-high heat and cook the onion and garlic until soft and fragrant.", "uses": [2, 3, 4] },
+      { "text": "Add the sprouts, potato and herbes de Provence and cook, stirring, for about 3 minutes.", "uses": [0, 1, 7] },
+      { "text": "Pour in the stock to cover, season with salt, pepper and red pepper flakes, stir, and put the lid on.", "uses": [5, 10, 8] },
+      "Turn the heat down and simmer 10 to 15 minutes, until the potato and sprouts are fork-tender.",
+      "Take the pot off the heat and blend until smooth with a stick blender (or in batches in a blender).",
+      { "text": "Stir in the milk and cheese until the cheese melts, then taste and add salt if it needs it.", "uses": [9, 6] },
+      "Serve with a few thin-sliced raw sprouts on top and crusty bread or a grilled cheese."
+    ] }
+  ],
+  "notes": {
+    "author": [
+      "A regular blender works if you don't have a stick blender.",
+      "Keeps 3 to 5 days in the fridge in an airtight container, or up to 3 months frozen; thaw overnight in the fridge before reheating."
+    ],
+    "readers": [
+      "The recipe doesn't say which potato. The author's answer: a starchy one like a Russet, or Yukon Gold.",
+      "Don't be put off by the sprouts; readers call it lush and satisfying."
+    ]
+  },
+  "source": { "site": "The Dinner Bite", "author": "Ájọkẹ", "url": "https://www.thedinnerbite.com/brussels-sprout-soup-with-potato/", "copied": "2026-12-21" }
+}

@@ -62,21 +62,22 @@ describe('the recipe list', () => {
     expect(root.querySelector('[data-more]')!.textContent).toBe('Fewer tags');
 
     const rare = tags[tags.length - 1];
+    const common = tags[0];
     tag(root, rare).click();
     expect(tag(root, rare).getAttribute('aria-pressed')).toBe('true');
     expect(document.activeElement).toBe(tag(root, rare));
     root.querySelector<HTMLButtonElement>('[data-more]')!.click();
     // A chosen tag stays in view when the rest are hidden.
     expect(tag(root, rare)).not.toBeNull();
-    tag(root, 'stew').click();
-    const both = RECIPES.filter((r) => r.tags.includes(rare) && r.tags.includes('stew'));
+    tag(root, common).click();
+    const both = RECIPES.filter((r) => r.tags.includes(rare) && r.tags.includes(common));
     expect(cards(root)).toHaveLength(both.length);
 
     go('#/r/venison-chili');
     expect(root.querySelector('h1')!.textContent).toBe('Award-Winning Venison Chili');
     go('#/');
-    expect(tag(root, 'stew').getAttribute('aria-pressed')).toBe('true');
-    tag(root, 'stew').click();
+    expect(tag(root, common).getAttribute('aria-pressed')).toBe('true');
+    tag(root, common).click();
     tag(root, rare).click();
     expect(cards(root)).toHaveLength(RECIPES.length);
     root.querySelector('[data-tags]')!.dispatchEvent(new MouseEvent('click', { bubbles: true }));
